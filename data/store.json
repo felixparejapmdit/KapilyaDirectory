@@ -197923,7 +197923,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-11-26T14:01:22.652Z",
+      "source_updated_at": "2026-12-01T06:52:45.823Z",
       "schedule": [
         {
           "id": "sch-upig-4-0600",
@@ -197966,12 +197966,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-upig-0-0800",
+          "id": "sch-upig-0-0830",
           "locale_id": "loc-upig",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": true
         }
@@ -223050,7 +223050,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-01T06:52:45.823Z",
       "schedule": [
         {
           "id": "sch-pansinao-ext-3-1845",
@@ -223063,12 +223063,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-pansinao-ext-0-0600",
+          "id": "sch-pansinao-ext-6-1800",
           "locale_id": "loc-pansinao-ext",
           "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "06:00",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -355953,7 +355953,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-01T06:52:45.823Z",
       "schedule": [
         {
           "id": "sch-ressureccion-4-0600",
@@ -355966,11 +355966,21 @@
           "is_cws": false
         },
         {
-          "id": "sch-ressureccion-4-1800",
+          "id": "sch-ressureccion-4-1830",
           "locale_id": "loc-ressureccion",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-ressureccion-6-1800",
+          "locale_id": "loc-ressureccion",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
           "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
@@ -355994,16 +356004,6 @@
           "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": true
-        },
-        {
-          "id": "sch-ressureccion-0-1000",
-          "locale_id": "loc-ressureccion",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
         }
       ],
       "phone": null,
@@ -482406,7 +482406,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-01T06:52:45.823Z",
       "schedule": [
         {
           "id": "sch-dinahican-3-1800",
@@ -482439,6 +482439,16 @@
           "is_cws": false
         },
         {
+          "id": "sch-dinahican-6-0600",
+          "locale_id": "loc-dinahican",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
           "id": "sch-dinahican-6-1500",
           "locale_id": "loc-dinahican",
           "service_type": "CWS",
@@ -482465,16 +482475,6 @@
           "day_of_week": 0,
           "day_name": "Sunday",
           "start_time": "06:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-dinahican-0-1000",
-          "locale_id": "loc-dinahican",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -562904,17 +562904,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-11-27T13:58:37.362Z",
+  "last_updated": "2026-12-01T06:52:45.911Z",
   "last_sync": {
-    "finished_at": "2026-11-27T13:58:37.362Z",
+    "finished_at": "2026-12-01T06:52:45.911Z",
     "trigger": "cli",
-    "status": "partial",
-    "message": "Checked 8,803 locales: 2 changed; 1 pages kept their previous data.",
+    "status": "success",
+    "message": "Checked 8,803 locales: 4 changed.",
     "locales_total": 8803,
-    "updated": 1,
+    "updated": 4,
     "added": 0,
-    "removed": 1,
-    "fetch_failures": 1,
-    "duration_ms": 1847026
+    "removed": 0,
+    "fetch_failures": 0,
+    "duration_ms": 1684524
   }
 }
