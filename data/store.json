@@ -30540,8 +30540,18 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-12-02T08:10:31.983Z",
+      "source_updated_at": "2026-12-03T12:46:56.853Z",
       "schedule": [
+        {
+          "id": "sch-hamilton-4-0600",
+          "locale_id": "loc-hamilton",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "06:00",
+          "language": "English",
+          "is_cws": false
+        },
         {
           "id": "sch-hamilton-4-2000",
           "locale_id": "loc-hamilton",
@@ -103351,7 +103361,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-03T12:46:56.853Z",
       "schedule": [
         {
           "id": "sch-ayat-4-0600",
@@ -103402,6 +103412,16 @@
           "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-ayat-0-0800",
+          "locale_id": "loc-ayat",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "08:00",
+          "language": "Tagalog",
+          "is_cws": true
         },
         {
           "id": "sch-ayat-0-1000",
@@ -562785,6 +562805,140 @@
           "is_cws": false
         }
       ]
+    },
+    {
+      "id": "loc-nagbayan-ext",
+      "district_id": "dist-zambales-south",
+      "name": "Nagbayan Ext.",
+      "slug": "nagbayan-ext",
+      "kind": "extension",
+      "address": "Prk 5, Sitio Alusiis, Nagbayan, Castillejos, Zambales, 2208, Philippines",
+      "latitude": 14.929017,
+      "longitude": 120.152827,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-03T12:46:56.853Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-nagbayan-ext-3-1900",
+          "locale_id": "loc-nagbayan-ext",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "19:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-nagbayan-ext-6-1800",
+          "locale_id": "loc-nagbayan-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
+    },
+    {
+      "id": "loc-oring-ext",
+      "district_id": "dist-mindoro-oriental-south",
+      "name": "Oring Ext",
+      "slug": "oring-ext",
+      "kind": "extension",
+      "address": "Sitio Oring, Sta. Maria, Mansalay, Oriental Mindoro, 5213, Philippines",
+      "latitude": 12.564366,
+      "longitude": 121.453576,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-03T12:46:56.853Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-oring-ext-3-1800",
+          "locale_id": "loc-oring-ext",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-oring-ext-6-1800",
+          "locale_id": "loc-oring-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
+    },
+    {
+      "id": "loc-veterans-village-ext",
+      "district_id": "dist-zamboanga-sibugay",
+      "name": "Veterans Village Ext",
+      "slug": "veterans-village-ext",
+      "kind": "extension",
+      "address": "Diversion Rd. Veterans Village, Ipil, Zamboanga Sibugay, 7001, Philippines",
+      "latitude": 7.783934437294687,
+      "longitude": 122.56919896024951,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-03T12:46:56.853Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-veterans-village-ext-3-1830",
+          "locale_id": "loc-veterans-village-ext",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-veterans-village-ext-4-1830",
+          "locale_id": "loc-veterans-village-ext",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-veterans-village-ext-6-1800",
+          "locale_id": "loc-veterans-village-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-veterans-village-ext-0-1000",
+          "locale_id": "loc-veterans-village-ext",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -562879,17 +563033,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-02T08:10:32.072Z",
+  "last_updated": "2026-12-03T12:46:56.923Z",
   "last_sync": {
-    "finished_at": "2026-12-02T08:10:32.072Z",
+    "finished_at": "2026-12-03T12:46:56.923Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,803 locales: 46 changed.",
-    "locales_total": 8803,
-    "updated": 46,
-    "added": 0,
+    "message": "Checked 8,806 locales: 5 changed.",
+    "locales_total": 8806,
+    "updated": 2,
+    "added": 3,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 2287226
+    "duration_ms": 1848245
   }
 }

@@ -1,6 +1,156 @@
 {
- "updated_at": "2026-12-02T08:10:32.464Z",
+ "updated_at": "2026-12-03T12:46:57.029Z",
  "entries": [
+  {
+   "id": "chg-1796302016923-ayat",
+   "at": "2026-12-03T12:46:56.923Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-ayat",
+   "slug": "ayat",
+   "name": "Ayat",
+   "kind": "local_congregation",
+   "district_id": "dist-masbate",
+   "district_name": "Masbate",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Sun 8:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796302016923-hamilton",
+   "at": "2026-12-03T12:46:56.923Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-hamilton",
+   "slug": "hamilton",
+   "name": "Hamilton, Ontario",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-iv",
+   "district_name": "Southern Ontario",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 8:00 PM · English; Sat 5:30 PM · English · CWS; Sat 8:00 PM · English",
+     "new": "Thu 6:00 AM · English; Thu 8:00 PM · English; Sat 5:30 PM · English · CWS; Sat 8:00 PM · English",
+     "removed": [],
+     "added": [
+      "Thu 6:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796302016923-nagbayan-ext",
+   "at": "2026-12-03T12:46:56.923Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-nagbayan-ext",
+   "slug": "nagbayan-ext",
+   "name": "Nagbayan Ext.",
+   "kind": "extension",
+   "district_id": "dist-zambales-south",
+   "district_name": "Zambales South",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Prk 5, Sitio Alusiis, Nagbayan, Castillejos, Zambales, 2208, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "14.92902, 120.15283"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 7:00 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 7:00 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796302016923-oring-ext",
+   "at": "2026-12-03T12:46:56.923Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-oring-ext",
+   "slug": "oring-ext",
+   "name": "Oring Ext",
+   "kind": "extension",
+   "district_id": "dist-mindoro-oriental-south",
+   "district_name": "Bongabong, Oriental Mindoro",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Sitio Oring, Sta. Maria, Mansalay, Oriental Mindoro, 5213, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "12.56437, 121.45358"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 6:00 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 6:00 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796302016923-veterans-village-ext",
+   "at": "2026-12-03T12:46:56.923Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-veterans-village-ext",
+   "slug": "veterans-village-ext",
+   "name": "Veterans Village Ext",
+   "kind": "extension",
+   "district_id": "dist-zamboanga-sibugay",
+   "district_name": "Zamboanga Sibugay",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Diversion Rd. Veterans Village, Ipil, Zamboanga Sibugay, 7001, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "7.78393, 122.56920"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 6:30 PM · Tagalog; Thu 6:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 6:30 PM · Tagalog",
+      "Thu 6:30 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796199032072-babatngon",
    "at": "2026-12-02T08:10:32.072Z",
