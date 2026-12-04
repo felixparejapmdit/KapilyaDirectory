@@ -1,6 +1,29 @@
 {
- "updated_at": "2026-12-04T09:35:04.802Z",
+ "updated_at": "2026-12-04T19:08:36.743Z",
  "entries": [
+  {
+   "id": "chg-1796411316600-libertad-6",
+   "at": "2026-12-04T19:08:36.600Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-libertad-6",
+   "slug": "libertad-6",
+   "name": "Libertad",
+   "kind": "local_congregation",
+   "district_id": "dist-valladolid-negros-occidental",
+   "district_name": "Valladolid, Negros Occidental",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Tagalog; Thu 5:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog",
+     "new": "Thu 5:45 AM · Tagalog; Thu 5:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "removed": [],
+     "added": [
+      "Sun 8:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796376904664-buenavista-ext-corr",
    "at": "2026-12-04T09:35:04.664Z",
