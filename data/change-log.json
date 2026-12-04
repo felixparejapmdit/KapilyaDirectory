@@ -1,6 +1,161 @@
 {
- "updated_at": "2026-12-03T12:46:57.029Z",
+ "updated_at": "2026-12-04T09:35:04.802Z",
  "entries": [
+  {
+   "id": "chg-1796376904664-buenavista-ext-corr",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-buenavista-ext-corr",
+   "slug": "buenavista-ext-corr",
+   "name": "Buenavista CORR",
+   "kind": "local_congregation",
+   "district_id": "dist-surigao-del-norte",
+   "district_name": "Surigao Del Norte",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Buenavista Ext",
+     "new": "Buenavista CORR"
+    },
+    {
+     "field": "kind",
+     "old": "Extension",
+     "new": "Local congregation"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796376904664-bulaon-1",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bulaon-1",
+   "slug": "bulaon-1",
+   "name": "Bulaon",
+   "kind": "local_congregation",
+   "district_id": "dist-pampanga-north",
+   "district_name": "Pampanga North",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:00 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 8:00 AM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:00 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sat 8:00 AM · Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1796376904664-camp-sampaguita",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-camp-sampaguita",
+   "slug": "camp-sampaguita",
+   "name": "Camp Sampaguita",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-south",
+   "district_name": "Metro Manila South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 9:00 AM · Tagalog; Wed 11:00 AM · Tagalog; Thu 10:00 AM · Tagalog; Sat 9:00 AM · Tagalog; Sat 11:00 AM · Tagalog; Sun 9:00 AM · Tagalog",
+     "new": "Wed 9:00 AM · Tagalog; Wed 11:00 AM · Tagalog; Thu 10:00 AM · Tagalog; Sat 9:00 AM · Tagalog; Sat 11:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sun 9:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796376904664-fernandez-ext",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-fernandez-ext",
+   "slug": "fernandez-ext",
+   "name": "Fernandez Ext",
+   "kind": "extension",
+   "district_id": "dist-pangasinan-central",
+   "district_name": "Lingayen, Pangasinan",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Sunrise Subd. Phase 2, Arellano Pontal, Dagupan City, Pangasinan, 2400, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "16.05479, 120.33997"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 7:00 PM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 7:00 PM · Tagalog",
+      "Sat 9:00 AM · Tagalog · CWS",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796376904664-palasan-gws",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-palasan-gws",
+   "slug": "palasan-gws",
+   "name": "Palasan GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-laguna-east",
+   "district_name": "Sta. Cruz, Laguna",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "new": "Wed 6:00 PM · Tagalog; Sat 3:00 PM · Tagalog · CWS; Sat 6:00 PM · Tagalog",
+     "removed": [
+      "Sun 8:30 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sat 3:00 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796376904664-panghulo",
+   "at": "2026-12-04T09:35:04.664Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-panghulo",
+   "slug": "panghulo",
+   "name": "Panghulo",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-north",
+   "district_name": "Camanava",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:45 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:45 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 7:45 PM · Tagalog; Sat 10:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Sat 10:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796302016923-ayat",
    "at": "2026-12-03T12:46:56.923Z",

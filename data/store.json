@@ -170109,9 +170109,9 @@
       "district_id": "dist-surigao-del-norte",
       "district_name": "Surigao Del Norte",
       "district_slug": "surigao-del-norte",
-      "name": "Buenavista Ext",
+      "name": "Buenavista CORR",
       "slug": "buenavista-ext-corr",
-      "kind": "extension",
+      "kind": "local_congregation",
       "address": "Barangay Buenavista, Dapa, Surigao Del Norte, 8417, Philippines",
       "latitude": 9.734955,
       "longitude": 126.028386,
@@ -170119,7 +170119,7 @@
         "Tagalog",
         "Cebuano"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
       "schedule": [
         {
           "id": "sch-buenavista-ext-corr-3-1830",
@@ -225488,7 +225488,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-11-26T14:01:22.652Z",
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
       "schedule": [
         {
           "id": "sch-bulaon-1-3-1900",
@@ -225527,16 +225527,6 @@
           "day_of_week": 6,
           "day_name": "Saturday",
           "start_time": "06:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-bulaon-1-6-0800",
-          "locale_id": "loc-bulaon-1",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -370850,7 +370840,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-11-26T14:01:22.652Z",
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
       "schedule": [
         {
           "id": "sch-panghulo-3-1945",
@@ -370881,6 +370871,16 @@
           "start_time": "19:45",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-panghulo-6-1000",
+          "locale_id": "loc-panghulo",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": true
         },
         {
           "id": "sch-panghulo-6-1800",
@@ -385194,7 +385194,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-02T08:10:31.983Z",
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
       "schedule": [
         {
           "id": "sch-camp-sampaguita-3-0900",
@@ -385247,12 +385247,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-camp-sampaguita-0-0900",
+          "id": "sch-camp-sampaguita-0-1000",
           "locale_id": "loc-camp-sampaguita",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "09:00",
+          "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -510401,7 +510401,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
       "schedule": [
         {
           "id": "sch-palasan-gws-3-1800",
@@ -510414,6 +510414,16 @@
           "is_cws": false
         },
         {
+          "id": "sch-palasan-gws-6-1500",
+          "locale_id": "loc-palasan-gws",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "15:00",
+          "language": "Tagalog",
+          "is_cws": true
+        },
+        {
           "id": "sch-palasan-gws-6-1800",
           "locale_id": "loc-palasan-gws",
           "service_type": "Worship",
@@ -510422,16 +510432,6 @@
           "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
-        },
-        {
-          "id": "sch-palasan-gws-0-0830",
-          "locale_id": "loc-palasan-gws",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:30",
-          "language": "Tagalog",
-          "is_cws": true
         }
       ],
       "phone": null,
@@ -562939,6 +562939,54 @@
           "is_cws": false
         }
       ]
+    },
+    {
+      "id": "loc-fernandez-ext",
+      "district_id": "dist-pangasinan-central",
+      "name": "Fernandez Ext",
+      "slug": "fernandez-ext",
+      "kind": "extension",
+      "address": "Sunrise Subd. Phase 2, Arellano Pontal, Dagupan City, Pangasinan, 2400, Philippines",
+      "latitude": 16.054793,
+      "longitude": 120.339972,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-04T09:35:04.583Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-fernandez-ext-3-1900",
+          "locale_id": "loc-fernandez-ext",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "19:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-fernandez-ext-6-0900",
+          "locale_id": "loc-fernandez-ext",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "09:00",
+          "language": "Tagalog",
+          "is_cws": true
+        },
+        {
+          "id": "sch-fernandez-ext-0-1000",
+          "locale_id": "loc-fernandez-ext",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -563033,17 +563081,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-03T12:46:56.923Z",
+  "last_updated": "2026-12-04T09:35:04.664Z",
   "last_sync": {
-    "finished_at": "2026-12-03T12:46:56.923Z",
+    "finished_at": "2026-12-04T09:35:04.664Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,806 locales: 5 changed.",
-    "locales_total": 8806,
-    "updated": 2,
-    "added": 3,
+    "message": "Checked 8,807 locales: 6 changed.",
+    "locales_total": 8807,
+    "updated": 5,
+    "added": 1,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1848245
+    "duration_ms": 2620760
   }
 }
