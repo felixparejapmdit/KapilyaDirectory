@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-04T19:08:36.743Z",
+ "updated_at": "2026-12-05T03:45:17.169Z",
  "entries": [
+  {
+   "id": "chg-1796442317061-ayat",
+   "at": "2026-12-05T03:45:17.061Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-ayat",
+   "slug": "ayat",
+   "name": "Ayat",
+   "kind": "local_congregation",
+   "district_id": "dist-masbate",
+   "district_name": "Masbate",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sat 6:00 AM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1796411316600-libertad-6",
    "at": "2026-12-04T19:08:36.600Z",

@@ -103361,7 +103361,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-03T12:46:56.853Z",
+      "source_updated_at": "2026-12-05T03:45:16.994Z",
       "schedule": [
         {
           "id": "sch-ayat-4-0600",
@@ -103379,26 +103379,6 @@
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-ayat-6-0600",
-          "locale_id": "loc-ayat",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "06:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-ayat-6-1800",
-          "locale_id": "loc-ayat",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
           "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
@@ -563091,9 +563071,9 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-04T19:08:36.600Z",
+  "last_updated": "2026-12-05T03:45:17.061Z",
   "last_sync": {
-    "finished_at": "2026-12-04T19:08:36.600Z",
+    "finished_at": "2026-12-05T03:45:17.061Z",
     "trigger": "cli",
     "status": "success",
     "message": "Checked 8,807 locales: 1 changed.",
@@ -563102,6 +563082,6 @@
     "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1650320
+    "duration_ms": 1518735
   }
 }
