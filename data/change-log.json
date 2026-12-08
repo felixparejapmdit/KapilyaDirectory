@@ -1,6 +1,83 @@
 {
- "updated_at": "2026-12-05T03:45:17.169Z",
+ "updated_at": "2026-12-08T05:18:28.096Z",
  "entries": [
+  {
+   "id": "chg-1796707108005-halswell-ext-christchurch",
+   "at": "2026-12-08T05:18:28.005Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-halswell-ext-christchurch",
+   "slug": "halswell-ext-christchurch",
+   "name": "Halswell",
+   "kind": "local_congregation",
+   "district_id": "dist-new-zealand-south",
+   "district_name": "New Zealand South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 7:30 PM · English; Sat 7:30 PM · English; Sun 11:00 AM · English · CWS",
+     "new": "Wed 7:30 PM · English; Sat 7:30 PM · English; Sun 11:00 AM · English · CWS",
+     "removed": [
+      "Tue 7:30 PM · English"
+     ],
+     "added": [
+      "Wed 7:30 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796707108005-pepsi-vanuatu-gws",
+   "at": "2026-12-08T05:18:28.005Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-pepsi-vanuatu-gws",
+   "slug": "pepsi-vanuatu-gws",
+   "name": "Pepsi, Vanuatu GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-australia-east",
+   "district_name": "New South Wales, Australia",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 5:30 PM · English; Sun 1:00 PM · English · CWS; Sun 2:00 PM · English",
+     "new": "Wed 5:30 PM · English; Sun 8:00 AM · English · CWS; Sun 10:00 AM · English",
+     "removed": [
+      "Sun 1:00 PM · English · CWS",
+      "Sun 2:00 PM · English"
+     ],
+     "added": [
+      "Sun 8:00 AM · English · CWS",
+      "Sun 10:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796707108005-calgary-west-alberta",
+   "at": "2026-12-08T05:18:28.005Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-calgary-west-alberta",
+   "slug": "calgary-west-alberta",
+   "name": "Westmount",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-v",
+   "district_name": "Calgary",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Temporarily using_Downtown chapel, at 804 MacDonald Ave., Calgary, Alberta, T2G 4M2, Canada",
+     "new": "1705 Westmount rd. NW, Calgary, Alberta, T2N 3M4, Canada"
+    },
+    {
+     "field": "location",
+     "old": "51.04129, -114.04346",
+     "new": "51.05188, -114.09854",
+     "moved_km": 4.03
+    }
+   ]
+  },
   {
    "id": "chg-1796442317061-ayat",
    "at": "2026-12-05T03:45:17.061Z",

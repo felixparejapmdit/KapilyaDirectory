@@ -5691,13 +5691,13 @@
       "name": "Westmount",
       "slug": "calgary-west-alberta",
       "kind": "local_congregation",
-      "address": "Temporarily using_Downtown chapel, at 804 MacDonald Ave., Calgary, Alberta, T2G 4M2, Canada",
-      "latitude": 51.04128886453054,
-      "longitude": -114.0434641168847,
+      "address": "1705 Westmount rd. NW, Calgary, Alberta, T2N 3M4, Canada",
+      "latitude": 51.05188099414904,
+      "longitude": -114.0985369245086,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-10-01T11:18:17.280Z",
+      "source_updated_at": "2026-12-08T05:18:27.947Z",
       "schedule": [
         {
           "id": "sch-calgary-west-alberta-3-1945",
@@ -61636,7 +61636,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-08T05:18:27.947Z",
       "schedule": [
         {
           "id": "sch-pepsi-vanuatu-gws-3-1730",
@@ -61649,22 +61649,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-pepsi-vanuatu-gws-0-1300",
+          "id": "sch-pepsi-vanuatu-gws-0-0800",
           "locale_id": "loc-pepsi-vanuatu-gws",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "13:00",
+          "start_time": "08:00",
           "language": "English",
           "is_cws": true
         },
         {
-          "id": "sch-pepsi-vanuatu-gws-0-1400",
+          "id": "sch-pepsi-vanuatu-gws-0-1000",
           "locale_id": "loc-pepsi-vanuatu-gws",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
+          "start_time": "10:00",
           "language": "English",
           "is_cws": false
         }
@@ -64202,14 +64202,14 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-08T05:18:27.947Z",
       "schedule": [
         {
-          "id": "sch-halswell-ext-christchurch-2-1930",
+          "id": "sch-halswell-ext-christchurch-3-1930",
           "locale_id": "loc-halswell-ext-christchurch",
           "service_type": "Worship",
-          "day_of_week": 2,
-          "day_name": "Tuesday",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
           "start_time": "19:30",
           "language": "English",
           "is_cws": false
@@ -563071,17 +563071,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-05T03:45:17.061Z",
+  "last_updated": "2026-12-08T05:18:28.005Z",
   "last_sync": {
-    "finished_at": "2026-12-05T03:45:17.061Z",
+    "finished_at": "2026-12-08T05:18:28.005Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,807 locales: 1 changed.",
+    "message": "Checked 8,807 locales: 3 changed.",
     "locales_total": 8807,
-    "updated": 1,
+    "updated": 3,
     "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1518735
+    "duration_ms": 1865956
   }
 }
