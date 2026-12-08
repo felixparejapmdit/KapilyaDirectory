@@ -1,6 +1,226 @@
 {
- "updated_at": "2026-12-08T05:18:28.096Z",
+ "updated_at": "2026-12-08T22:15:39.330Z",
  "entries": [
+  {
+   "id": "chg-1796768139188-battersea-london-england",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-battersea-london-england",
+   "slug": "battersea-london-england",
+   "name": "Battersea, London, England",
+   "kind": "local_congregation",
+   "district_id": "dist-united-kingdom",
+   "district_name": "Britain South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 7:00 AM · English; Thu 8:00 PM · English; Sat 7:00 PM · English; Sun 10:00 AM · English; Sun 10:30 AM · English · CWS",
+     "new": "Tue 7:30 PM · English; Thu 7:00 AM · English; Thu 8:00 PM · English; Fri 8:00 PM · English; Sat 7:00 PM · English; Sun 10:00 AM · English; Sun 10:30 AM · English · CWS",
+     "removed": [],
+     "added": [
+      "Tue 7:30 PM · English",
+      "Fri 8:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-goroka-png",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-goroka-png",
+   "slug": "goroka-png",
+   "name": "Goroka,Papua New Guinea GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-lae-city-png",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-lae-city-png",
+   "slug": "lae-city-png",
+   "name": "Lae City, Papua New Guinea",
+   "kind": "local_congregation",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-leamington-ontario",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-leamington-ontario",
+   "slug": "leamington-ontario",
+   "name": "Leamington, Ontario GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-canada-iv",
+   "district_name": "Southern Ontario",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 9:00 PM · English; Sat 9:00 PM · English",
+     "new": "Wed 8:00 PM · English; Sat 8:00 PM · English",
+     "removed": [
+      "Wed 9:00 PM · English",
+      "Sat 9:00 PM · English"
+     ],
+     "added": [
+      "Wed 8:00 PM · English",
+      "Sat 8:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-madang-papua-new-guinea",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-madang-papua-new-guinea",
+   "slug": "madang-papua-new-guinea",
+   "name": "Madang, Papua New Guinea",
+   "kind": "local_congregation",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-port-moresby",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-port-moresby",
+   "slug": "port-moresby",
+   "name": "Port Moresby, PNG",
+   "kind": "local_congregation",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-st-johns-new-foundland-gws",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-st-johns-new-foundland-gws",
+   "slug": "st-johns-new-foundland-gws",
+   "name": "St. John's, Newfoundland GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-canada-vii",
+   "district_name": "Quebec and Atlantic Canada",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Maeza residence_, 3 Adventure avenue, St. John's, New Foundland and Labrador, A1B 0K7, Canada",
+     "new": "Geraldine Rubia, 41 Shaw st., St. John's, New Foundland and Labrador, A1E 2w7, Canada"
+    },
+    {
+     "field": "location",
+     "old": "47.56971, -52.72676",
+     "new": "47.54676, -52.72812",
+     "moved_km": 2.55
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-west-taraka-png-ext",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-west-taraka-png-ext",
+   "slug": "west-taraka-png-ext",
+   "name": "West Taraka, PNG EXT (Lae)",
+   "kind": "extension",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-wewak",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-wewak",
+   "slug": "wewak",
+   "name": "Wewak",
+   "kind": "local_congregation",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796768139188-wimbledon-england",
+   "at": "2026-12-08T22:15:39.188Z",
+   "source": "cli",
+   "action": "removed",
+   "locale_id": "loc-wimbledon-england",
+   "slug": "wimbledon-england",
+   "name": "Wimbledon, England",
+   "kind": "local_congregation",
+   "district_id": "dist-united-kingdom",
+   "district_name": "Britain South",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Earlsfield Primary School, Tranmere Rd, London, SW18 3QQ, England",
+     "new": null
+    },
+    {
+     "field": "schedule",
+     "old": "Tue 7:30 PM · English; Fri 6:15 PM · English · CWS; Fri 8:00 PM · English",
+     "new": null,
+     "removed": [
+      "Tue 7:30 PM · English",
+      "Fri 6:15 PM · English · CWS",
+      "Fri 8:00 PM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1796707108005-halswell-ext-christchurch",
    "at": "2026-12-08T05:18:28.005Z",
