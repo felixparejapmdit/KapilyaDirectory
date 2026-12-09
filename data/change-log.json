@@ -1,6 +1,338 @@
 {
- "updated_at": "2026-12-08T22:15:39.330Z",
+ "updated_at": "2026-12-09T06:56:06.906Z",
  "entries": [
+  {
+   "id": "chg-1796799366800-baguio-city",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-baguio-city",
+   "slug": "baguio-city",
+   "name": "Baguio City",
+   "kind": "local_congregation",
+   "district_id": "dist-benguet",
+   "district_name": "Benguet",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Tagalog; Thu 2:45 PM · English / English Sign; Thu 7:00 PM · Tagalog; Sat 6:00 PM · English; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog / Tagalog Sign",
+     "new": "Wed 7:00 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 2:45 PM · English / English Sign; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · English / English Sign; Sun 6:00 AM · Tagalog; Sun 8:00 AM · English · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sat 6:00 PM · English",
+      "Sun 8:00 AM · Tagalog · CWS",
+      "Sun 10:00 AM · Tagalog / Tagalog Sign"
+     ],
+     "added": [
+      "Wed 7:00 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog",
+      "Sat 6:00 PM · English / English Sign",
+      "Sun 8:00 AM · English · CWS",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-bielefeld-germany",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bielefeld-germany",
+   "slug": "bielefeld-germany",
+   "name": "Bielefeld,Germany EXT (Bonn)",
+   "kind": "extension",
+   "district_id": "dist-central-europe",
+   "district_name": "Central Europe",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:30 PM · English / German; Sat 10:30 AM · German",
+     "new": "Thu 6:30 PM · English / German; Sat 6:30 PM · English / German",
+     "removed": [
+      "Sat 10:30 AM · German"
+     ],
+     "added": [
+      "Sat 6:30 PM · English / German"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-gwangju-si",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-gwangju-si",
+   "slug": "gwangju-si",
+   "name": "Gwangju-Si",
+   "kind": "local_congregation",
+   "district_id": "dist-south-korea",
+   "district_name": "South Korea",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 9:30 PM · Korean; Sat 11:00 AM · Tagalog; Sat 9:00 PM · Tagalog; Sun 8:30 AM · Korean; Sun 11:00 AM · Tagalog",
+     "new": "Sat 11:00 AM · English; Sat 9:00 PM · Tagalog; Sun 8:30 AM · Korean; Sun 11:00 AM · Tagalog",
+     "removed": [
+      "Tue 9:30 PM · Korean",
+      "Sat 11:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sat 11:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-hongkong-east-china",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-hongkong-east-china",
+   "slug": "hongkong-east-china",
+   "name": "Hongkong East",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 9:45 AM · Tagalog; Wed 1:00 PM · Tagalog; Wed 8:30 PM · English; Sat 10:00 AM · Tagalog; Sat 12:00 PM · English · CWS; Sat 2:00 PM · English; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog",
+     "new": "Wed 9:45 AM · Tagalog; Wed 8:30 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · English; Sat 2:00 PM · English · CWS; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · Tagalog",
+     "removed": [
+      "Wed 1:00 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 12:00 PM · English · CWS",
+      "Sat 2:00 PM · English",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 9:00 AM · Tagalog",
+      "Sat 12:00 PM · English",
+      "Sat 2:00 PM · English · CWS",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-hongkong-west-china",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-hongkong-west-china",
+   "slug": "hongkong-west-china",
+   "name": "Hongkong West",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "phone",
+     "old": "852-9207-3172",
+     "new": "+852 62328282"
+    },
+    {
+     "field": "schedule",
+     "old": "Thu 10:00 AM · Tagalog; Thu 9:00 PM · English; Sat 10:00 AM · Tagalog; Sat 2:00 PM · English; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 12:45 PM · English · CWS; Sun 3:00 PM · English",
+     "new": "Thu 9:00 AM · Tagalog; Thu 8:30 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 12:45 PM · English · CWS; Sun 3:00 PM · English",
+     "removed": [
+      "Thu 10:00 AM · Tagalog",
+      "Thu 9:00 PM · English",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 2:00 PM · English",
+      "Sun 8:00 AM · Tagalog"
+     ],
+     "added": [
+      "Thu 9:00 AM · Tagalog",
+      "Thu 8:30 PM · English",
+      "Sat 9:00 AM · Tagalog",
+      "Sat 12:00 PM · English",
+      "Sun 8:30 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-honiarasolomon-islands-gws",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-honiarasolomon-islands-gws",
+   "slug": "honiarasolomon-islands-gws",
+   "name": "Honiara,Solomon Islands GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-kowloon-hongkong-china",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-kowloon-hongkong-china",
+   "slug": "kowloon-hongkong-china",
+   "name": "Kowloon",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 9:00 AM · Tagalog; Thu 3:00 PM · Tagalog; Thu 9:00 PM · English; Sat 10:00 AM · English; Sat 2:00 PM · English; Sun 8:00 AM · Tagalog; Sun 10:30 AM · Tagalog; Sun 12:15 PM · English · CWS; Sun 2:00 PM · English",
+     "new": "Thu 9:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · English; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 12:45 PM · English · CWS; Sun 3:00 PM · English",
+     "removed": [
+      "Thu 3:00 PM · Tagalog",
+      "Sat 10:00 AM · English",
+      "Sat 2:00 PM · English",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 10:30 AM · Tagalog",
+      "Sun 12:15 PM · English · CWS",
+      "Sun 2:00 PM · English"
+     ],
+     "added": [
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · English",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 11:00 AM · Tagalog",
+      "Sun 12:45 PM · English · CWS",
+      "Sun 3:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-kwun-tong-kowloon-hongkong",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-kwun-tong-kowloon-hongkong",
+   "slug": "kwun-tong-kowloon-hongkong",
+   "name": "Kwun Tong, Kowloon",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 9:00 AM · Tagalog; Thu 2:00 PM · Tagalog; Sat 10:00 AM · English; Sat 2:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 5:00 PM · English",
+     "new": "Thu 9:00 AM · Tagalog; Sat 9:00 AM · English; Sat 12:00 PM · Tagalog; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · English",
+     "removed": [
+      "Thu 2:00 PM · Tagalog",
+      "Sat 10:00 AM · English",
+      "Sat 2:00 PM · Tagalog",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog",
+      "Sun 5:00 PM · English"
+     ],
+     "added": [
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · Tagalog",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-motukea-gws",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-motukea-gws",
+   "slug": "motukea-gws",
+   "name": "Motukea GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-mount-hagen-png",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-mount-hagen-png",
+   "slug": "mount-hagen-png",
+   "name": "Mount Hagen GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-queensland-australia",
+   "district_name": "Queensland, Australia",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Victoria, Australia",
+     "new": "Queensland, Australia"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-nelson",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-nelson",
+   "slug": "nelson",
+   "name": "Nelson GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-new-zealand-south",
+   "district_name": "New Zealand South",
+   "changes": [
+    {
+     "field": "address",
+     "old": "The Headingly Centre Richmond, #2 Headingly Lane, Richmond, 7020, New Zealand",
+     "new": "Trafalgar Street Hall, 67 Trafalgar Street, The Wood Nelson, 7010, New Zealand"
+    },
+    {
+     "field": "location",
+     "old": "-41.32743, 173.17342",
+     "new": "-41.25210, 173.32090",
+     "moved_km": 14.9
+    }
+   ]
+  },
+  {
+   "id": "chg-1796799366800-north-york-ontario-canada",
+   "at": "2026-12-09T06:56:06.800Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-north-york-ontario-canada",
+   "slug": "north-york-ontario-canada",
+   "name": "North York",
+   "kind": "local_congregation",
+   "district_id": "dist-eastern-canada",
+   "district_name": "Greater Toronto",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 8:00 PM · English; Sat 7:00 PM · English; Sat 8:45 PM · English · CWS",
+     "new": "Thu 8:00 PM · English; Sat 6:00 PM · English · CWS; Sat 8:00 PM · English",
+     "removed": [
+      "Sat 7:00 PM · English",
+      "Sat 8:45 PM · English · CWS"
+     ],
+     "added": [
+      "Sat 6:00 PM · English · CWS",
+      "Sat 8:00 PM · English"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796768139188-battersea-london-england",
    "at": "2026-12-08T22:15:39.188Z",
