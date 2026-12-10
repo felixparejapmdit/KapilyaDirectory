@@ -25428,7 +25428,7 @@
         "English",
         "English Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "schedule": [
         {
           "id": "sch-prince-edward-island-canada-3-2030",
@@ -25471,6 +25471,16 @@
           "language": "English",
           "language2": "English Sign",
           "is_cws": false
+        },
+        {
+          "id": "sch-prince-edward-island-canada-0-1200",
+          "locale_id": "loc-prince-edward-island-canada",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "12:00",
+          "language": "English",
+          "is_cws": true
         }
       ],
       "phone": "902 786 7542",
@@ -35052,7 +35062,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "schedule": [
         {
           "id": "sch-north-point-3-0930",
@@ -35061,16 +35071,6 @@
           "day_of_week": 3,
           "day_name": "Wednesday",
           "start_time": "09:30",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-north-point-3-1400",
-          "locale_id": "loc-north-point",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "14:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35085,42 +35085,42 @@
           "is_cws": false
         },
         {
-          "id": "sch-north-point-6-1000",
+          "id": "sch-north-point-6-0930",
           "locale_id": "loc-north-point",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "09:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-north-point-6-1400",
+          "id": "sch-north-point-6-1200",
           "locale_id": "loc-north-point",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "12:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-north-point-6-2000",
+          "id": "sch-north-point-6-2030",
           "locale_id": "loc-north-point",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "20:00",
+          "start_time": "20:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-north-point-0-0800",
+          "id": "sch-north-point-0-0830",
           "locale_id": "loc-north-point",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35135,22 +35135,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-north-point-0-1400",
+          "id": "sch-north-point-0-1500",
           "locale_id": "loc-north-point",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-north-point-0-1700",
-          "locale_id": "loc-north-point",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "17:00",
+          "start_time": "15:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -35173,65 +35163,65 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-11-15T02:03:02.173Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "schedule": [
         {
-          "id": "sch-fo-tan-hongkong-4-1000",
+          "id": "sch-fo-tan-hongkong-4-0900",
           "locale_id": "loc-fo-tan-hongkong",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-fo-tan-hongkong-4-1400",
+          "id": "sch-fo-tan-hongkong-4-1500",
           "locale_id": "loc-fo-tan-hongkong",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "14:00",
+          "start_time": "15:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-fo-tan-hongkong-6-1000",
+          "id": "sch-fo-tan-hongkong-6-0900",
           "locale_id": "loc-fo-tan-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-fo-tan-hongkong-6-1145",
-          "locale_id": "loc-fo-tan-hongkong",
-          "service_type": "CWS",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "11:45",
+          "start_time": "09:00",
           "language": "English",
-          "is_cws": true
+          "is_cws": false
+        },
+        {
+          "id": "sch-fo-tan-hongkong-6-1200",
+          "locale_id": "loc-fo-tan-hongkong",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "12:00",
+          "language": "Tagalog",
+          "is_cws": false
         },
         {
           "id": "sch-fo-tan-hongkong-6-1400",
           "locale_id": "loc-fo-tan-hongkong",
-          "service_type": "Worship",
+          "service_type": "CWS",
           "day_of_week": 6,
           "day_name": "Saturday",
           "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
+          "language": "English",
+          "is_cws": true
         },
         {
-          "id": "sch-fo-tan-hongkong-0-0800",
+          "id": "sch-fo-tan-hongkong-0-0830",
           "locale_id": "loc-fo-tan-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35246,23 +35236,13 @@
           "is_cws": false
         },
         {
-          "id": "sch-fo-tan-hongkong-0-1400",
+          "id": "sch-fo-tan-hongkong-0-1500",
           "locale_id": "loc-fo-tan-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-fo-tan-hongkong-0-1700",
-          "locale_id": "loc-fo-tan-hongkong",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "17:00",
-          "language": "Tagalog",
+          "start_time": "15:00",
+          "language": "English",
           "is_cws": false
         }
       ],
@@ -35284,7 +35264,7 @@
         "English",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "schedule": [
         {
           "id": "sch-sai-kung-new-territories-4-2030",
@@ -35297,42 +35277,42 @@
           "is_cws": false
         },
         {
-          "id": "sch-sai-kung-new-territories-6-1000",
+          "id": "sch-sai-kung-new-territories-6-0900",
           "locale_id": "loc-sai-kung-new-territories",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-sai-kung-new-territories-6-1400",
+          "id": "sch-sai-kung-new-territories-6-1200",
           "locale_id": "loc-sai-kung-new-territories",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "12:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-sai-kung-new-territories-0-1030",
+          "id": "sch-sai-kung-new-territories-0-0830",
           "locale_id": "loc-sai-kung-new-territories",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "10:30",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-sai-kung-new-territories-0-1400",
+          "id": "sch-sai-kung-new-territories-0-1100",
           "locale_id": "loc-sai-kung-new-territories",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
+          "start_time": "11:00",
           "language": "English",
           "is_cws": false
         }
@@ -69285,9 +69265,9 @@
     },
     {
       "id": "loc-casablanca-morocco",
-      "district_id": "dist-northern-africa",
-      "district_name": "Northern Africa",
-      "district_slug": "northern-africa",
+      "district_id": "dist-spain",
+      "district_name": "Spain",
+      "district_slug": "spain",
       "name": "Casablanca, Morocco GWS",
       "slug": "casablanca-morocco",
       "kind": "group_worship_service",
@@ -69297,7 +69277,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "schedule": [
         {
           "id": "sch-casablanca-morocco-0-0930",
@@ -562701,7 +562681,7 @@
     },
     {
       "id": "loc-rabat-morocco-gws",
-      "district_id": "dist-northern-africa",
+      "district_id": "dist-spain",
       "name": "Rabat, Morocco GWS",
       "slug": "rabat-morocco-gws",
       "kind": "group_worship_service",
@@ -562711,7 +562691,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-11-27T00:59:04.147Z",
+      "source_updated_at": "2026-12-10T01:26:18.999Z",
       "phone": null,
       "email": null,
       "schedule": [
@@ -563012,17 +562992,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-09T06:56:06.800Z",
+  "last_updated": "2026-12-10T01:26:19.087Z",
   "last_sync": {
-    "finished_at": "2026-12-09T06:56:06.800Z",
+    "finished_at": "2026-12-10T01:26:19.087Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,806 locales: 12 changed.",
+    "message": "Checked 8,806 locales: 6 changed.",
     "locales_total": 8806,
-    "updated": 12,
+    "updated": 6,
     "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1937214
+    "duration_ms": 3123819
   }
 }

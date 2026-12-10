@@ -1,6 +1,171 @@
 {
- "updated_at": "2026-12-09T06:56:06.906Z",
+ "updated_at": "2026-12-10T01:26:19.222Z",
  "entries": [
+  {
+   "id": "chg-1796865979087-casablanca-morocco",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-casablanca-morocco",
+   "slug": "casablanca-morocco",
+   "name": "Casablanca, Morocco GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-spain",
+   "district_name": "Spain",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Northern Africa",
+     "new": "Spain"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796865979087-north-point",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-north-point",
+   "slug": "north-point",
+   "name": "North Point",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 9:30 AM · Tagalog; Wed 2:00 PM · Tagalog; Wed 8:30 PM · English; Sat 10:00 AM · Tagalog; Sat 2:00 PM · English; Sat 8:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 5:00 PM · Tagalog",
+     "new": "Wed 9:30 AM · Tagalog; Wed 8:30 PM · English; Sat 9:30 AM · Tagalog; Sat 12:00 PM · English; Sat 8:30 PM · Tagalog; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · Tagalog",
+     "removed": [
+      "Wed 2:00 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 2:00 PM · English",
+      "Sat 8:00 PM · Tagalog",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog",
+      "Sun 5:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 9:30 AM · Tagalog",
+      "Sat 12:00 PM · English",
+      "Sat 8:30 PM · Tagalog",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796865979087-fo-tan-hongkong",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-fo-tan-hongkong",
+   "slug": "fo-tan-hongkong",
+   "name": "Prince Edward",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 10:00 AM · Tagalog; Thu 2:00 PM · Tagalog; Sat 10:00 AM · Tagalog; Sat 11:45 AM · English · CWS; Sat 2:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 5:00 PM · Tagalog",
+     "new": "Thu 9:00 AM · Tagalog; Thu 3:00 PM · Tagalog; Sat 9:00 AM · English; Sat 12:00 PM · Tagalog; Sat 2:00 PM · English · CWS; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · English",
+     "removed": [
+      "Thu 10:00 AM · Tagalog",
+      "Thu 2:00 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 11:45 AM · English · CWS",
+      "Sat 2:00 PM · Tagalog",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog",
+      "Sun 5:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 9:00 AM · Tagalog",
+      "Thu 3:00 PM · Tagalog",
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · Tagalog",
+      "Sat 2:00 PM · English · CWS",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796865979087-rabat-morocco-gws",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-rabat-morocco-gws",
+   "slug": "rabat-morocco-gws",
+   "name": "Rabat, Morocco GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-spain",
+   "district_name": "Spain",
+   "changes": [
+    {
+     "field": "district",
+     "old": "Northern Africa",
+     "new": "Spain"
+    }
+   ]
+  },
+  {
+   "id": "chg-1796865979087-sai-kung-new-territories",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sai-kung-new-territories",
+   "slug": "sai-kung-new-territories",
+   "name": "Sai Kung",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 8:30 PM · English; Sat 10:00 AM · Tagalog; Sat 2:00 PM · Tagalog; Sun 10:30 AM · Tagalog; Sun 2:00 PM · English",
+     "new": "Thu 8:30 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · Tagalog; Sun 8:30 AM · Tagalog; Sun 11:00 AM · English",
+     "removed": [
+      "Sat 10:00 AM · Tagalog",
+      "Sat 2:00 PM · Tagalog",
+      "Sun 10:30 AM · Tagalog",
+      "Sun 2:00 PM · English"
+     ],
+     "added": [
+      "Sat 9:00 AM · Tagalog",
+      "Sat 12:00 PM · Tagalog",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 11:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796865979087-prince-edward-island-canada",
+   "at": "2026-12-10T01:26:19.087Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-prince-edward-island-canada",
+   "slug": "prince-edward-island-canada",
+   "name": "Summerside, Prince Edward Island",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-vii",
+   "district_name": "Quebec and Atlantic Canada",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 8:30 PM · English; Thu 8:00 PM · English / English Sign; Sat 9:00 AM · English; Sun 10:00 AM · English / English Sign",
+     "new": "Wed 8:30 PM · English; Thu 8:00 PM · English / English Sign; Sat 9:00 AM · English; Sun 10:00 AM · English / English Sign; Sun 12:00 PM · English · CWS",
+     "removed": [],
+     "added": [
+      "Sun 12:00 PM · English · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796799366800-baguio-city",
    "at": "2026-12-09T06:56:06.800Z",
