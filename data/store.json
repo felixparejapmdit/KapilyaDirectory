@@ -13292,7 +13292,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-11-10T12:38:44.410Z",
+      "source_updated_at": "2026-12-10T19:41:38.659Z",
       "schedule": [
         {
           "id": "sch-vaughan-ontario-4-2000",
@@ -13313,16 +13313,6 @@
           "start_time": "10:00",
           "language": "English",
           "is_cws": false
-        },
-        {
-          "id": "sch-vaughan-ontario-6-1200",
-          "locale_id": "loc-vaughan-ontario",
-          "service_type": "CWS",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "12:00",
-          "language": "English",
-          "is_cws": true
         }
       ],
       "phone": "416-856-0652",
@@ -16706,56 +16696,6 @@
       ],
       "phone": "671-486-6810",
       "email": null
-    },
-    {
-      "id": "loc-inarajan-ext",
-      "district_id": "dist-marianas-islands",
-      "district_name": "Micronesia",
-      "district_slug": "marianas-islands",
-      "name": "Inarajan Ext (Apra Heights)",
-      "slug": "inarajan-ext",
-      "kind": "extension",
-      "address": "Temporarily using Apra Heights chapel_, 209 Chalan Kindo Street, Sta. Rita, 96915, GUAM",
-      "latitude": 13.2687892,
-      "longitude": 144.7419977,
-      "languages": [
-        "English"
-      ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
-      "schedule": [
-        {
-          "id": "sch-inarajan-ext-3-1930",
-          "locale_id": "loc-inarajan-ext",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "19:30",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-inarajan-ext-3-1930-2",
-          "locale_id": "loc-inarajan-ext",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "19:30",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-inarajan-ext-0-1000",
-          "locale_id": "loc-inarajan-ext",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "10:00",
-          "language": "English",
-          "is_cws": false
-        }
-      ],
-      "phone": "671-797-8871",
-      "email": "apraheights.destinado@gmail.com"
     },
     {
       "id": "loc-koblervillemp",
@@ -25357,7 +25297,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-12-08T22:15:39.098Z",
+      "source_updated_at": "2026-12-10T19:41:38.659Z",
       "schedule": [
         {
           "id": "sch-st-johns-new-foundland-gws-3-2030",
@@ -25365,26 +25305,6 @@
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "20:30",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-st-johns-new-foundland-gws-4-2030",
-          "locale_id": "loc-st-johns-new-foundland-gws",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "20:30",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-st-johns-new-foundland-gws-6-2030",
-          "locale_id": "loc-st-johns-new-foundland-gws",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
           "start_time": "20:30",
           "language": "English",
           "is_cws": false
@@ -35335,55 +35255,45 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T19:41:38.659Z",
       "schedule": [
         {
-          "id": "sch-shatin-hongkong-4-1000",
+          "id": "sch-shatin-hongkong-4-0900",
           "locale_id": "loc-shatin-hongkong",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-shatin-hongkong-4-1400",
-          "locale_id": "loc-shatin-hongkong",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-shatin-hongkong-6-1000",
+          "id": "sch-shatin-hongkong-6-0900",
           "locale_id": "loc-shatin-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-shatin-hongkong-6-1400",
+          "id": "sch-shatin-hongkong-6-1200",
           "locale_id": "loc-shatin-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "12:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-shatin-hongkong-0-0800",
+          "id": "sch-shatin-hongkong-0-0830",
           "locale_id": "loc-shatin-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35398,22 +35308,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-shatin-hongkong-0-1400",
+          "id": "sch-shatin-hongkong-0-1500",
           "locale_id": "loc-shatin-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-shatin-hongkong-0-1700",
-          "locale_id": "loc-shatin-hongkong",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "17:00",
+          "start_time": "15:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -35436,45 +35336,45 @@
         "English",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-10T19:41:38.659Z",
       "schedule": [
         {
-          "id": "sch-tuen-mun-hongkong-6-1000",
+          "id": "sch-tuen-mun-hongkong-6-0900",
           "locale_id": "loc-tuen-mun-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-tuen-mun-hongkong-6-1400",
+          "id": "sch-tuen-mun-hongkong-6-1200",
           "locale_id": "loc-tuen-mun-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "12:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-tuen-mun-hongkong-0-1030",
+          "id": "sch-tuen-mun-hongkong-0-0830",
           "locale_id": "loc-tuen-mun-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "10:30",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-tuen-mun-hongkong-0-1400",
+          "id": "sch-tuen-mun-hongkong-0-1100",
           "locale_id": "loc-tuen-mun-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
+          "start_time": "11:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -35497,7 +35397,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-11-14T02:28:35.204Z",
+      "source_updated_at": "2026-12-10T19:41:38.659Z",
       "schedule": [
         {
           "id": "sch-wanchai-hongkong-4-1000",
@@ -35506,16 +35406,6 @@
           "day_of_week": 4,
           "day_name": "Thursday",
           "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-wanchai-hongkong-4-1400",
-          "locale_id": "loc-wanchai-hongkong",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "14:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35530,22 +35420,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-wanchai-hongkong-6-1000",
+          "id": "sch-wanchai-hongkong-6-0900",
           "locale_id": "loc-wanchai-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-wanchai-hongkong-6-1400",
+          "id": "sch-wanchai-hongkong-6-1200",
           "locale_id": "loc-wanchai-hongkong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "12:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35566,16 +35456,6 @@
           "day_of_week": 0,
           "day_name": "Sunday",
           "start_time": "11:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-wanchai-hongkong-0-1400",
-          "locale_id": "loc-wanchai-hongkong",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "14:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -562992,17 +562872,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-10T01:26:19.087Z",
+  "last_updated": "2026-12-10T19:41:38.716Z",
   "last_sync": {
-    "finished_at": "2026-12-10T01:26:19.087Z",
+    "finished_at": "2026-12-10T19:41:38.716Z",
     "trigger": "cli",
-    "status": "success",
-    "message": "Checked 8,806 locales: 6 changed.",
-    "locales_total": 8806,
-    "updated": 6,
+    "status": "partial",
+    "message": "Checked 8,805 locales: 6 changed; 1 pages kept their previous data.",
+    "locales_total": 8805,
+    "updated": 5,
     "added": 0,
-    "removed": 0,
-    "fetch_failures": 0,
-    "duration_ms": 3123819
+    "removed": 1,
+    "fetch_failures": 1,
+    "duration_ms": 1739675
   }
 }

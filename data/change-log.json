@@ -1,6 +1,178 @@
 {
- "updated_at": "2026-12-10T01:26:19.222Z",
+ "updated_at": "2026-12-10T19:41:38.805Z",
  "entries": [
+  {
+   "id": "chg-1796931698716-inarajan-ext",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "removed",
+   "locale_id": "loc-inarajan-ext",
+   "slug": "inarajan-ext",
+   "name": "Inarajan Ext (Apra Heights)",
+   "kind": "extension",
+   "district_id": "dist-marianas-islands",
+   "district_name": "Micronesia",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Temporarily using Apra Heights chapel_, 209 Chalan Kindo Street, Sta. Rita, 96915, GUAM",
+     "new": null
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 7:30 PM · English; Wed 7:30 PM · English; Sun 10:00 AM · English",
+     "new": null,
+     "removed": [
+      "Wed 7:30 PM · English",
+      "Wed 7:30 PM · English",
+      "Sun 10:00 AM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1796931698716-shatin-hongkong",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-shatin-hongkong",
+   "slug": "shatin-hongkong",
+   "name": "Shatin",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 10:00 AM · Tagalog; Thu 2:00 PM · Tagalog; Sat 10:00 AM · English; Sat 2:00 PM · English; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 5:00 PM · Tagalog",
+     "new": "Thu 9:00 AM · Tagalog; Sat 9:00 AM · English; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · Tagalog",
+     "removed": [
+      "Thu 10:00 AM · Tagalog",
+      "Thu 2:00 PM · Tagalog",
+      "Sat 10:00 AM · English",
+      "Sat 2:00 PM · English",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog",
+      "Sun 5:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 9:00 AM · Tagalog",
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · English",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796931698716-st-johns-new-foundland-gws",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-st-johns-new-foundland-gws",
+   "slug": "st-johns-new-foundland-gws",
+   "name": "St. John's, Newfoundland GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-canada-vii",
+   "district_name": "Quebec and Atlantic Canada",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 8:30 PM · English; Thu 8:30 PM · English; Sat 8:30 PM · English; Sun 10:00 AM · English · CWS; Sun 10:30 AM · English",
+     "new": "Wed 8:30 PM · English; Sun 10:00 AM · English · CWS; Sun 10:30 AM · English",
+     "removed": [
+      "Thu 8:30 PM · English",
+      "Sat 8:30 PM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1796931698716-tuen-mun-hongkong",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-tuen-mun-hongkong",
+   "slug": "tuen-mun-hongkong",
+   "name": "Tuen Mun",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Sat 10:00 AM · English; Sat 2:00 PM · English; Sun 10:30 AM · Tagalog; Sun 2:00 PM · Tagalog",
+     "new": "Sat 9:00 AM · English; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog",
+     "removed": [
+      "Sat 10:00 AM · English",
+      "Sat 2:00 PM · English",
+      "Sun 10:30 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · English",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 11:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1796931698716-vaughan-ontario",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-vaughan-ontario",
+   "slug": "vaughan-ontario",
+   "name": "Vaughan",
+   "kind": "local_congregation",
+   "district_id": "dist-eastern-canada",
+   "district_name": "Greater Toronto",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 8:00 PM · English; Sat 10:00 AM · English; Sat 12:00 PM · English · CWS",
+     "new": "Thu 8:00 PM · English; Sat 10:00 AM · English",
+     "removed": [
+      "Sat 12:00 PM · English · CWS"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1796931698716-wanchai-hongkong",
+   "at": "2026-12-10T19:41:38.716Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-wanchai-hongkong",
+   "slug": "wanchai-hongkong",
+   "name": "Wanchai",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 10:00 AM · Tagalog; Thu 2:00 PM · Tagalog; Thu 9:00 PM · English; Sat 10:00 AM · Tagalog; Sat 2:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 5:00 PM · English",
+     "new": "Thu 10:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 5:00 PM · English",
+     "removed": [
+      "Thu 2:00 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 2:00 PM · Tagalog",
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 9:00 AM · Tagalog",
+      "Sat 12:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796865979087-casablanca-morocco",
    "at": "2026-12-10T01:26:19.087Z",
