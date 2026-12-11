@@ -34598,7 +34598,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-12-09T06:56:06.729Z",
+      "source_updated_at": "2026-12-11T11:59:23.392Z",
       "schedule": [
         {
           "id": "sch-kowloon-hongkong-china-4-0900",
@@ -34627,7 +34627,7 @@
           "day_of_week": 6,
           "day_name": "Saturday",
           "start_time": "09:00",
-          "language": "English",
+          "language": "Tagalog",
           "is_cws": false
         },
         {
@@ -562872,17 +562872,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-10T19:41:38.716Z",
+  "last_updated": "2026-12-11T11:59:23.445Z",
   "last_sync": {
-    "finished_at": "2026-12-10T19:41:38.716Z",
+    "finished_at": "2026-12-11T11:59:23.445Z",
     "trigger": "cli",
-    "status": "partial",
-    "message": "Checked 8,805 locales: 6 changed; 1 pages kept their previous data.",
+    "status": "success",
+    "message": "Checked 8,805 locales: 1 changed.",
     "locales_total": 8805,
-    "updated": 5,
+    "updated": 1,
     "added": 0,
-    "removed": 1,
-    "fetch_failures": 1,
-    "duration_ms": 1739675
+    "removed": 0,
+    "fetch_failures": 0,
+    "duration_ms": 2201208
   }
 }

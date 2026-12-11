@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-10T19:41:38.805Z",
+ "updated_at": "2026-12-11T11:59:23.538Z",
  "entries": [
+  {
+   "id": "chg-1796990363445-kowloon-hongkong-china",
+   "at": "2026-12-11T11:59:23.445Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-kowloon-hongkong-china",
+   "slug": "kowloon-hongkong-china",
+   "name": "Kowloon",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 9:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · English; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 12:45 PM · English · CWS; Sun 3:00 PM · English",
+     "new": "Thu 9:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · English; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 12:45 PM · English · CWS; Sun 3:00 PM · English",
+     "removed": [
+      "Sat 9:00 AM · English"
+     ],
+     "added": [
+      "Sat 9:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796931698716-inarajan-ext",
    "at": "2026-12-10T19:41:38.716Z",
