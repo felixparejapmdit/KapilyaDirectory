@@ -3594,16 +3594,16 @@
       "district_id": "dist-western-canada",
       "district_name": "British Columbia",
       "district_slug": "western-canada",
-      "name": "Kelowna GWS",
+      "name": "Kelowna",
       "slug": "kelowna-bc",
-      "kind": "group_worship_service",
+      "kind": "local_congregation",
       "address": "174 Asher rd., Kelowna, British Columbia, V1X 3h6, Canada",
       "latitude": 49.890084339208144,
       "longitude": -119.39161606358999,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-kelowna-bc-3-1930",
@@ -4734,25 +4734,25 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
-          "id": "sch-drumhelleralberta-2-1945",
+          "id": "sch-drumhelleralberta-2-1930",
           "locale_id": "loc-drumhelleralberta",
           "service_type": "Worship",
           "day_of_week": 2,
           "day_name": "Tuesday",
-          "start_time": "19:45",
+          "start_time": "19:30",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-drumhelleralberta-6-1900",
+          "id": "sch-drumhelleralberta-6-1930",
           "locale_id": "loc-drumhelleralberta",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "19:00",
+          "start_time": "19:30",
           "language": "English",
           "is_cws": false
         }
@@ -4775,18 +4775,8 @@
         "English",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
-        {
-          "id": "sch-calgary-north-alberta-2-0530",
-          "locale_id": "loc-calgary-north-alberta",
-          "service_type": "Worship",
-          "day_of_week": 2,
-          "day_name": "Tuesday",
-          "start_time": "05:30",
-          "language": "English",
-          "is_cws": false
-        },
         {
           "id": "sch-calgary-north-alberta-2-1945",
           "locale_id": "loc-calgary-north-alberta",
@@ -4798,21 +4788,11 @@
           "is_cws": false
         },
         {
-          "id": "sch-calgary-north-alberta-3-1945",
+          "id": "sch-calgary-north-alberta-3-0530",
           "locale_id": "loc-calgary-north-alberta",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "19:45",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-calgary-north-alberta-5-0530",
-          "locale_id": "loc-calgary-north-alberta",
-          "service_type": "Worship",
-          "day_of_week": 5,
-          "day_name": "Friday",
           "start_time": "05:30",
           "language": "English",
           "is_cws": false
@@ -13021,7 +13001,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-sault-ste-marie-ontario-gws-4-0530",
@@ -13064,12 +13044,12 @@
           "is_cws": true
         },
         {
-          "id": "sch-sault-ste-marie-ontario-gws-6-1900",
+          "id": "sch-sault-ste-marie-ontario-gws-6-2000",
           "locale_id": "loc-sault-ste-marie-ontario-gws",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "19:00",
+          "start_time": "20:00",
           "language": "English",
           "is_cws": false
         }
@@ -18054,7 +18034,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-loveland-2-1900",
@@ -18067,12 +18047,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-loveland-6-1000",
+          "id": "sch-loveland-6-1100",
           "locale_id": "loc-loveland",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "10:00",
+          "start_time": "11:00",
           "language": "English",
           "is_cws": false
         }
@@ -27809,15 +27789,15 @@
       "languages": [
         "Spanish"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
-          "id": "sch-north-bogota-colombia-3-1930",
+          "id": "sch-north-bogota-colombia-3-1600",
           "locale_id": "loc-north-bogota-colombia",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "19:30",
+          "start_time": "16:00",
           "language": "Spanish",
           "is_cws": false
         },
@@ -35397,7 +35377,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-12-10T19:41:38.659Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-wanchai-hongkong-4-1000",
@@ -35440,12 +35420,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-wanchai-hongkong-0-0800",
+          "id": "sch-wanchai-hongkong-0-0830",
           "locale_id": "loc-wanchai-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -35460,12 +35440,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-wanchai-hongkong-0-1700",
+          "id": "sch-wanchai-hongkong-0-1500",
           "locale_id": "loc-wanchai-hongkong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "17:00",
+          "start_time": "15:00",
           "language": "English",
           "is_cws": false
         }
@@ -35488,26 +35468,26 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
-          "id": "sch-yuen-long-hong-kong-4-0930",
+          "id": "sch-yuen-long-hong-kong-4-0900",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "09:30",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-4-1200",
+          "id": "sch-yuen-long-hong-kong-6-0900",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "12:00",
-          "language": "Tagalog",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "09:00",
+          "language": "English",
           "is_cws": false
         },
         {
@@ -35521,13 +35501,13 @@
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-6-1400",
+          "id": "sch-yuen-long-hong-kong-6-1200",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
-          "language": "English",
+          "start_time": "12:00",
+          "language": "Tagalog",
           "is_cws": false
         },
         {
@@ -35541,32 +35521,32 @@
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-0-1030",
+          "id": "sch-yuen-long-hong-kong-0-0830",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "10:30",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-0-1400",
+          "id": "sch-yuen-long-hong-kong-0-1100",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "14:00",
+          "start_time": "11:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-0-1600",
+          "id": "sch-yuen-long-hong-kong-0-1300",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "16:00",
+          "start_time": "13:00",
           "language": "English",
           "is_cws": true
         }
@@ -41671,16 +41651,16 @@
       "district_id": "dist-taiwan",
       "district_name": "Taiwan",
       "district_slug": "taiwan",
-      "name": "Xinwu EXT (Zhongli)",
+      "name": "Xinwu",
       "slug": "xinwu-ext",
-      "kind": "extension",
+      "kind": "local_congregation",
       "address": "627, Zhonghua road, Xinwu District, Taoyuan County, 320, Taiwan",
       "latitude": 24.9756793,
       "longitude": 121.1055262,
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-xinwu-ext-3-2115",
@@ -53109,15 +53089,15 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
-          "id": "sch-calgiary-italy-4-1900",
+          "id": "sch-calgiary-italy-4-2000",
           "locale_id": "loc-calgiary-italy",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "19:00",
+          "start_time": "20:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -53556,14 +53536,14 @@
       "name": "Napoli/Naples",
       "slug": "napoli-italy",
       "kind": "local_congregation",
-      "address": "Via Benedetto, Cairoli 28, Napoli, 80100, Italy",
-      "latitude": 40.859469,
-      "longitude": 14.268894,
+      "address": "Via Ignacio, Palconieri, Napoli, 80100, Italy",
+      "latitude": 40.869434,
+      "longitude": 14.268936,
       "languages": [
         "Tagalog",
         "Italian"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-napoli-italy-4-1900",
@@ -226258,7 +226238,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-10-13T12:06:38.206Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-dolores-porac-1-4-0530",
@@ -226291,22 +226271,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-dolores-porac-1-0-0600",
+          "id": "sch-dolores-porac-1-0-0700",
           "locale_id": "loc-dolores-porac-1",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "06:00",
+          "start_time": "07:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-dolores-porac-1-0-0800",
+          "id": "sch-dolores-porac-1-0-1000",
           "locale_id": "loc-dolores-porac-1",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": true
         }
@@ -377985,7 +377965,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-barangka-marikina-3-1830",
@@ -378008,12 +377988,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-barangka-marikina-4-1000",
+          "id": "sch-barangka-marikina-4-1630",
           "locale_id": "loc-barangka-marikina",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "10:00",
+          "start_time": "16:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -378038,6 +378018,16 @@
           "is_cws": false
         },
         {
+          "id": "sch-barangka-marikina-6-1000",
+          "locale_id": "loc-barangka-marikina",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": true
+        },
+        {
           "id": "sch-barangka-marikina-6-1800",
           "locale_id": "loc-barangka-marikina",
           "service_type": "Worship",
@@ -378056,16 +378046,6 @@
           "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
-        },
-        {
-          "id": "sch-barangka-marikina-0-0800",
-          "locale_id": "loc-barangka-marikina",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:00",
-          "language": "Tagalog",
-          "is_cws": true
         },
         {
           "id": "sch-barangka-marikina-0-1000",
@@ -380102,7 +380082,7 @@
         "Tagalog",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-baseco-4-0545",
@@ -380157,23 +380137,23 @@
         {
           "id": "sch-baseco-0-1000",
           "locale_id": "loc-baseco",
-          "service_type": "CWS",
+          "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
           "start_time": "10:00",
           "language": "Tagalog",
-          "is_cws": true
-        },
-        {
-          "id": "sch-baseco-0-1400",
-          "locale_id": "loc-baseco",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "14:00",
-          "language": "Tagalog",
           "language2": "Tagalog Sign",
           "is_cws": false
+        },
+        {
+          "id": "sch-baseco-0-1200",
+          "locale_id": "loc-baseco",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "12:00",
+          "language": "Tagalog",
+          "is_cws": true
         }
       ],
       "phone": null,
@@ -380263,7 +380243,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-blumentritt-3-1945",
@@ -380316,16 +380296,6 @@
           "is_cws": false
         },
         {
-          "id": "sch-blumentritt-0-0815",
-          "locale_id": "loc-blumentritt",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:15",
-          "language": "Tagalog",
-          "is_cws": true
-        },
-        {
           "id": "sch-blumentritt-0-1000",
           "locale_id": "loc-blumentritt",
           "service_type": "Worship",
@@ -380334,6 +380304,16 @@
           "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-blumentritt-0-1230",
+          "locale_id": "loc-blumentritt",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "12:30",
+          "language": "Tagalog",
+          "is_cws": true
         }
       ],
       "phone": null,
@@ -380828,7 +380808,7 @@
         "Tagalog",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-16T20:21:35.894Z",
       "schedule": [
         {
           "id": "sch-paco-1-4-0545",
@@ -380841,23 +380821,23 @@
           "is_cws": false
         },
         {
-          "id": "sch-paco-1-4-1645",
+          "id": "sch-paco-1-4-1600",
           "locale_id": "loc-paco-1",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "16:45",
+          "start_time": "16:00",
           "language": "Tagalog",
           "language2": "Tagalog Sign",
           "is_cws": false
         },
         {
-          "id": "sch-paco-1-4-2015",
+          "id": "sch-paco-1-4-2000",
           "locale_id": "loc-paco-1",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "20:15",
+          "start_time": "20:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -562811,17 +562791,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-16T05:30:03.778Z",
+  "last_updated": "2026-12-16T20:21:35.981Z",
   "last_sync": {
-    "finished_at": "2026-12-16T05:30:03.778Z",
+    "finished_at": "2026-12-16T20:21:35.981Z",
     "trigger": "cli",
-    "status": "success",
-    "message": "Checked 8,805 locales: 13 changed.",
+    "status": "partial",
+    "message": "Checked 8,804 locales: 16 changed; 1 pages kept their previous data.",
     "locales_total": 8805,
-    "updated": 13,
+    "updated": 16,
     "added": 0,
     "removed": 0,
-    "fetch_failures": 0,
-    "duration_ms": 3083709
+    "fetch_failures": 1,
+    "duration_ms": 2141708
   }
 }

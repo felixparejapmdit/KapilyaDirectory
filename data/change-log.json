@@ -1,6 +1,428 @@
 {
- "updated_at": "2026-12-16T05:30:03.908Z",
+ "updated_at": "2026-12-16T20:21:36.128Z",
  "entries": [
+  {
+   "id": "chg-1797452495981-barangka-marikina",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-barangka-marikina",
+   "slug": "barangka-marikina",
+   "name": "Barangka- Marikina",
+   "kind": "local_congregation",
+   "district_id": "dist-marikina",
+   "district_name": "Marikina",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 10:00 AM · Tagalog; Thu 7:30 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 4:30 PM · Tagalog; Thu 7:30 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 10:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Thu 10:00 AM · Tagalog",
+      "Sun 8:00 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Thu 4:30 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-baseco",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-baseco",
+   "slug": "baseco",
+   "name": "Baseco",
+   "kind": "local_congregation",
+   "district_id": "dist-maynila",
+   "district_name": "MAYNILA",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Tagalog; Thu 3:45 PM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog · CWS; Sun 2:00 PM · Tagalog / Tagalog Sign",
+     "new": "Thu 5:45 AM · Tagalog; Thu 3:45 PM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog / Tagalog Sign; Sun 12:00 PM · Tagalog · CWS",
+     "removed": [
+      "Sun 10:00 AM · Tagalog · CWS",
+      "Sun 2:00 PM · Tagalog / Tagalog Sign"
+     ],
+     "added": [
+      "Sun 10:00 AM · Tagalog / Tagalog Sign",
+      "Sun 12:00 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-blumentritt",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-blumentritt",
+   "slug": "blumentritt",
+   "name": "Blumentritt",
+   "kind": "local_congregation",
+   "district_id": "dist-maynila",
+   "district_name": "MAYNILA",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:45 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:15 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:45 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog; Sun 12:30 PM · Tagalog · CWS",
+     "removed": [
+      "Sun 8:15 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sun 12:30 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-calgiary-italy",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-calgiary-italy",
+   "slug": "calgiary-italy",
+   "name": "Cagliari GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-southern-europe",
+   "district_name": "Italy South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 7:00 PM · Tagalog; Sun 11:00 AM · Tagalog",
+     "new": "Thu 8:00 PM · Tagalog; Sun 11:00 AM · Tagalog",
+     "removed": [
+      "Thu 7:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 8:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-drumhelleralberta",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-drumhelleralberta",
+   "slug": "drumhelleralberta",
+   "name": "Drumheller GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-canada-v",
+   "district_name": "Calgary",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 7:45 PM · English; Sat 7:00 PM · English",
+     "new": "Tue 7:30 PM · English; Sat 7:30 PM · English",
+     "removed": [
+      "Tue 7:45 PM · English",
+      "Sat 7:00 PM · English"
+     ],
+     "added": [
+      "Tue 7:30 PM · English",
+      "Sat 7:30 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-calgary-north-alberta",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-calgary-north-alberta",
+   "slug": "calgary-north-alberta",
+   "name": "Falconridge",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-v",
+   "district_name": "Calgary",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 5:30 AM · English; Tue 7:45 PM · English; Wed 7:45 PM · Tagalog; Fri 5:30 AM · English; Fri 7:45 PM · English; Sat 6:30 AM · Tagalog; Sat 9:00 AM · English · CWS",
+     "new": "Tue 7:45 PM · English; Wed 5:30 AM · English; Fri 7:45 PM · English; Sat 6:30 AM · Tagalog; Sat 9:00 AM · English · CWS",
+     "removed": [
+      "Tue 5:30 AM · English",
+      "Wed 7:45 PM · Tagalog",
+      "Fri 5:30 AM · English"
+     ],
+     "added": [
+      "Wed 5:30 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-kelowna-bc",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-kelowna-bc",
+   "slug": "kelowna-bc",
+   "name": "Kelowna",
+   "kind": "local_congregation",
+   "district_id": "dist-western-canada",
+   "district_name": "British Columbia",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Kelowna GWS",
+     "new": "Kelowna"
+    },
+    {
+     "field": "kind",
+     "old": "Group Worship Service (GWS)",
+     "new": "Local congregation"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-loveland",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-loveland",
+   "slug": "loveland",
+   "name": "Loveland,Colorado",
+   "kind": "local_congregation",
+   "district_id": "dist-mountain-states",
+   "district_name": "Mountain States",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 7:00 PM · English; Sat 10:00 AM · English",
+     "new": "Tue 7:00 PM · English; Sat 11:00 AM · English",
+     "removed": [
+      "Sat 10:00 AM · English"
+     ],
+     "added": [
+      "Sat 11:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-dolores-porac-1",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-dolores-porac-1",
+   "slug": "dolores-porac-1",
+   "name": "Mancatian",
+   "kind": "local_congregation",
+   "district_id": "dist-pampanga-north",
+   "district_name": "Pampanga North",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "new": "Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 7:00 AM · Tagalog; Sun 10:00 AM · Tagalog · CWS",
+     "removed": [
+      "Sun 6:00 AM · Tagalog",
+      "Sun 8:00 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sun 7:00 AM · Tagalog",
+      "Sun 10:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-napoli-italy",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-napoli-italy",
+   "slug": "napoli-italy",
+   "name": "Napoli/Naples",
+   "kind": "local_congregation",
+   "district_id": "dist-southern-europe",
+   "district_name": "Italy South",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Via Benedetto, Cairoli 28, Napoli, 80100, Italy",
+     "new": "Via Ignacio, Palconieri, Napoli, 80100, Italy"
+    },
+    {
+     "field": "location",
+     "old": "40.85947, 14.26889",
+     "new": "40.86943, 14.26894",
+     "moved_km": 1.11
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-north-bogota-colombia",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-north-bogota-colombia",
+   "slug": "north-bogota-colombia",
+   "name": "North Bogota,Colombia GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-brazil",
+   "district_name": "South America",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:30 PM · Spanish; Sat 10:00 AM · Spanish",
+     "new": "Wed 4:00 PM · Spanish; Sat 10:00 AM · Spanish",
+     "removed": [
+      "Wed 7:30 PM · Spanish"
+     ],
+     "added": [
+      "Wed 4:00 PM · Spanish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-paco-1",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-paco-1",
+   "slug": "paco-1",
+   "name": "Paco",
+   "kind": "local_congregation",
+   "district_id": "dist-maynila",
+   "district_name": "MAYNILA",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · English; Thu 4:45 PM · Tagalog / Tagalog Sign; Thu 8:15 PM · Tagalog; Sat 10:00 AM · English · CWS; Sat 6:00 PM · English; Sun 7:00 AM · Tagalog; Sun 2:00 PM · Tagalog / Tagalog Sign",
+     "new": "Thu 5:45 AM · English; Thu 4:00 PM · Tagalog / Tagalog Sign; Thu 8:00 PM · Tagalog; Sat 10:00 AM · English · CWS; Sat 6:00 PM · English; Sun 7:00 AM · Tagalog; Sun 2:00 PM · Tagalog / Tagalog Sign",
+     "removed": [
+      "Thu 4:45 PM · Tagalog / Tagalog Sign",
+      "Thu 8:15 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 4:00 PM · Tagalog / Tagalog Sign",
+      "Thu 8:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-sault-ste-marie-ontario-gws",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sault-ste-marie-ontario-gws",
+   "slug": "sault-ste-marie-ontario-gws",
+   "name": "Sault Ste Marie, Ontario",
+   "kind": "local_congregation",
+   "district_id": "dist-eastern-canada",
+   "district_name": "Greater Toronto",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · English; Thu 8:00 PM · English; Sat 8:00 AM · English; Sat 4:30 PM · English · CWS; Sat 7:00 PM · English",
+     "new": "Thu 5:30 AM · English; Thu 8:00 PM · English; Sat 8:00 AM · English; Sat 4:30 PM · English · CWS; Sat 8:00 PM · English",
+     "removed": [
+      "Sat 7:00 PM · English"
+     ],
+     "added": [
+      "Sat 8:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-wanchai-hongkong",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-wanchai-hongkong",
+   "slug": "wanchai-hongkong",
+   "name": "Wanchai",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 10:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 5:00 PM · English",
+     "new": "Thu 10:00 AM · Tagalog; Thu 9:00 PM · English; Sat 9:00 AM · Tagalog; Sat 12:00 PM · Tagalog; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 3:00 PM · English",
+     "removed": [
+      "Sun 8:00 AM · Tagalog",
+      "Sun 5:00 PM · English"
+     ],
+     "added": [
+      "Sun 8:30 AM · Tagalog",
+      "Sun 3:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-xinwu-ext",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-xinwu-ext",
+   "slug": "xinwu-ext",
+   "name": "Xinwu",
+   "kind": "local_congregation",
+   "district_id": "dist-taiwan",
+   "district_name": "Taiwan",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Xinwu EXT (Zhongli)",
+     "new": "Xinwu"
+    },
+    {
+     "field": "kind",
+     "old": "Extension",
+     "new": "Local congregation"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797452495981-yuen-long-hong-kong",
+   "at": "2026-12-16T20:21:35.981Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-yuen-long-hong-kong",
+   "slug": "yuen-long-hong-kong",
+   "name": "Yuen Long",
+   "kind": "local_congregation",
+   "district_id": "dist-china",
+   "district_name": "Hongkong",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 9:30 AM · Tagalog; Thu 12:00 PM · Tagalog; Sat 10:00 AM · English; Sat 2:00 PM · English; Sun 8:00 AM · Tagalog; Sun 10:30 AM · Tagalog; Sun 2:00 PM · Tagalog; Sun 4:00 PM · English · CWS",
+     "new": "Thu 9:00 AM · Tagalog; Sat 9:00 AM · English; Sat 10:00 AM · English; Sat 12:00 PM · Tagalog; Sun 8:00 AM · Tagalog; Sun 8:30 AM · Tagalog; Sun 11:00 AM · Tagalog; Sun 1:00 PM · English · CWS",
+     "removed": [
+      "Thu 9:30 AM · Tagalog",
+      "Thu 12:00 PM · Tagalog",
+      "Sat 2:00 PM · English",
+      "Sun 10:30 AM · Tagalog",
+      "Sun 2:00 PM · Tagalog",
+      "Sun 4:00 PM · English · CWS"
+     ],
+     "added": [
+      "Thu 9:00 AM · Tagalog",
+      "Sat 9:00 AM · English",
+      "Sat 12:00 PM · Tagalog",
+      "Sun 8:30 AM · Tagalog",
+      "Sun 11:00 AM · Tagalog",
+      "Sun 1:00 PM · English · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1797399003778-bato-gws-1",
    "at": "2026-12-16T05:30:03.778Z",
