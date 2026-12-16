@@ -1,6 +1,344 @@
 {
- "updated_at": "2026-12-11T11:59:23.538Z",
+ "updated_at": "2026-12-16T05:30:03.908Z",
  "entries": [
+  {
+   "id": "chg-1797399003778-bato-gws-1",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bato-gws-1",
+   "slug": "bato-gws-1",
+   "name": "Bato GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-quezon-north",
+   "district_name": "Quezon North",
+   "changes": [
+    {
+     "field": "location",
+     "old": "14.64238, 121.58192",
+     "new": "14.95229, 121.84378",
+     "moved_km": 44.5
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-caidquid",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-caidquid",
+   "slug": "caidquid",
+   "name": "Caidquid",
+   "kind": "local_congregation",
+   "district_id": "dist-capiz",
+   "district_name": "Capiz",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 5:40 AM · Tagalog / Ilonggo; Wed 5:40 PM · Tagalog / Ilonggo; Sat 6:00 AM · Tagalog / Ilonggo; Sat 8:00 AM · Tagalog · CWS; Sat 10:00 AM · Tagalog / Ilonggo",
+     "new": "Wed 5:40 AM · Tagalog / Tagalog Sign; Wed 5:40 PM · Tagalog / Ilonggo; Sat 6:00 AM · Tagalog / Tagalog Sign; Sat 8:00 AM · Tagalog · CWS; Sat 10:00 AM · Tagalog / Ilonggo",
+     "removed": [
+      "Wed 5:40 AM · Tagalog / Ilonggo",
+      "Sat 6:00 AM · Tagalog / Ilonggo"
+     ],
+     "added": [
+      "Wed 5:40 AM · Tagalog / Tagalog Sign",
+      "Sat 6:00 AM · Tagalog / Tagalog Sign"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-cardiff-wales",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-cardiff-wales",
+   "slug": "cardiff-wales",
+   "name": "Cardiff, Wales",
+   "kind": "local_congregation",
+   "district_id": "dist-britain-north",
+   "district_name": "Britain North",
+   "changes": [
+    {
+     "field": "phone",
+     "old": "0044-770-378-4830",
+     "new": "+44 73 6744 9028"
+    },
+    {
+     "field": "email",
+     "old": "elumirjason@yahoo.com",
+     "new": "lucerononilon@gmail.com"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-dinahican",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-dinahican",
+   "slug": "dinahican",
+   "name": "Dinahican",
+   "kind": "local_congregation",
+   "district_id": "dist-quezon-north",
+   "district_name": "Quezon North",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 6:30 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "new": "Wed 6:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 6:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sat 6:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-macabling",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-macabling",
+   "slug": "macabling",
+   "name": "Macabling",
+   "kind": "local_congregation",
+   "district_id": "dist-sta-rosa-city-laguna",
+   "district_name": "Sta. Rosa City, Laguna",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 AM · Tagalog; Wed 10:00 AM · Tagalog; Wed 2:00 PM · Tagalog; Wed 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 10:00 AM · Tagalog; Sat 2:00 PM · Tagalog; Sat 4:00 PM · Tagalog · CWS",
+     "new": "Wed 8:00 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 2:00 PM · Tagalog; Thu 7:30 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 6:00 AM · Tagalog",
+      "Wed 10:00 AM · Tagalog",
+      "Wed 2:00 PM · Tagalog",
+      "Wed 7:00 PM · Tagalog",
+      "Sat 10:00 AM · Tagalog",
+      "Sat 2:00 PM · Tagalog",
+      "Sat 4:00 PM · Tagalog · CWS"
+     ],
+     "added": [
+      "Wed 8:00 PM · Tagalog",
+      "Thu 5:30 AM · Tagalog",
+      "Thu 2:00 PM · Tagalog",
+      "Thu 7:30 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 8:00 AM · Tagalog · CWS",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-malabag",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-malabag",
+   "slug": "malabag",
+   "name": "Malabag",
+   "kind": "local_congregation",
+   "district_id": "dist-cavite-south",
+   "district_name": "Dasmarinas City, Cavite",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Temp. @ Old Compd., Gov. Camerino Dr. Malabag, Silang, Cavite, 4118, Philippines",
+     "new": "Gov. Camerino Dr. Malabag, Silang, Cavite, 4118, Philippines"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-pag-itan",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-pag-itan",
+   "slug": "pag-itan",
+   "name": "Pag-itan",
+   "kind": "local_congregation",
+   "district_id": "dist-quezon-north",
+   "district_name": "Quezon North",
+   "changes": [
+    {
+     "field": "location",
+     "old": "15.01833, 121.83861",
+     "new": "15.01862, 121.83880",
+     "moved_km": 0.04
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-pontevedra",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-pontevedra",
+   "slug": "pontevedra",
+   "name": "Pontevedra",
+   "kind": "local_congregation",
+   "district_id": "dist-capiz",
+   "district_name": "Capiz",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:40 AM · Ilonggo / Tagalog Sign; Thu 6:00 PM · Ilonggo / Tagalog; Sun 6:00 AM · Ilonggo / Tagalog Sign; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Ilonggo / Tagalog",
+     "new": "Thu 5:40 AM · Ilonggo; Thu 6:00 PM · Ilonggo / Tagalog; Sun 6:00 AM · Ilonggo; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Ilonggo / Tagalog",
+     "removed": [
+      "Thu 5:40 AM · Ilonggo / Tagalog Sign",
+      "Sun 6:00 AM · Ilonggo / Tagalog Sign"
+     ],
+     "added": [
+      "Thu 5:40 AM · Ilonggo",
+      "Sun 6:00 AM · Ilonggo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-salisbury-england",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-salisbury-england",
+   "slug": "salisbury-england",
+   "name": "Salisbury, England GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-united-kingdom",
+   "district_name": "Britain South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 6:00 PM · English; Sat 4:00 PM · English",
+     "new": "Tue 6:00 PM · English",
+     "removed": [
+      "Sat 4:00 PM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-san-fernando-2",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-san-fernando-2",
+   "slug": "san-fernando-2",
+   "name": "San Fernando City",
+   "kind": "local_congregation",
+   "district_id": "dist-la-union",
+   "district_name": "La Union",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · English / English Sign; Thu 7:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · English · CWS; Sun 10:00 AM · English / English Sign",
+     "new": "Thu 5:30 AM · English; Thu 7:00 PM · Tagalog / Tagalog Sign; Sun 6:00 AM · Tagalog; Sun 8:00 AM · English · CWS; Sun 10:00 AM · English / English Sign",
+     "removed": [
+      "Thu 5:30 AM · English / English Sign",
+      "Thu 7:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 5:30 AM · English",
+      "Thu 7:00 PM · Tagalog / Tagalog Sign"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-sta-quiteria",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sta-quiteria",
+   "slug": "sta-quiteria",
+   "name": "Sta. Quiteria",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-north",
+   "district_name": "Camanava",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 8:00 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 3:00 PM · Tagalog; Thu 8:00 PM · Tagalog; Sat 4:00 PM · Tagalog; Sat 8:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:45 PM · Tagalog; Sun 8:30 AM · Tagalog · CWS; Sun 2:00 PM · Tagalog",
+     "removed": [
+      "Wed 8:00 PM · Tagalog",
+      "Thu 5:45 AM · Tagalog",
+      "Thu 3:00 PM · Tagalog",
+      "Thu 8:00 PM · Tagalog",
+      "Sat 4:00 PM · Tagalog",
+      "Sat 8:00 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 10:00 AM · Tagalog"
+     ],
+     "added": [
+      "Wed 7:45 PM · Tagalog",
+      "Sun 2:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-tori-tori",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-tori-tori",
+   "slug": "tori-tori",
+   "name": "Tori-Tori",
+   "kind": "local_congregation",
+   "district_id": "dist-pangasinan-west",
+   "district_name": "Alaminos City, Pangasinan",
+   "changes": [
+    {
+     "field": "address",
+     "old": "c/o Lokal ng Batiarao, Sitio Mangasin, Brgy Tori-Tori, Anda, Pangasinan, 2405, Philippines",
+     "new": "Temp. Chapel, Sitio Mangasin, Brgy Tori-Tori, Anda, Pangasinan, 2405, Philippines"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797399003778-yamanashi",
+   "at": "2026-12-16T05:30:03.778Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-yamanashi",
+   "slug": "yamanashi",
+   "name": "Yamanashi",
+   "kind": "local_congregation",
+   "district_id": "dist-japan",
+   "district_name": "Tokyo, Japan",
+   "changes": [
+    {
+     "field": "address",
+     "old": "1020 Shimakamijo, Kai-shi, Yamanashi-ken, 400-0123, Japan",
+     "new": "Yamanashi-ken, Kai-shi, Shimakamijo, 1020, Japan"
+    },
+    {
+     "field": "location",
+     "old": "35.68473, 138.48335",
+     "new": "35.59677, 139.70951",
+     "moved_km": 111.23
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 7:15 PM · Tagalog / Nihongo; Sun 11:00 AM · Tagalog / Nihongo",
+     "new": "Wed 8:30 PM · Tagalog / Nihongo; Sun 11:00 AM · Tagalog / Nihongo",
+     "removed": [
+      "Wed 7:15 PM · Tagalog / Nihongo"
+     ],
+     "added": [
+      "Wed 8:30 PM · Tagalog / Nihongo"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1796990363445-kowloon-hongkong-china",
    "at": "2026-12-11T11:59:23.445Z",
