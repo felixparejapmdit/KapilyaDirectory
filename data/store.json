@@ -4772,10 +4772,9 @@
       "latitude": 51.081086139665125,
       "longitude": -114.00698215920701,
       "languages": [
-        "English",
-        "Tagalog"
+        "English"
       ],
-      "source_updated_at": "2026-12-16T20:21:35.894Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
         {
           "id": "sch-calgary-north-alberta-2-1945",
@@ -4814,7 +4813,7 @@
           "day_of_week": 6,
           "day_name": "Saturday",
           "start_time": "06:30",
-          "language": "Tagalog",
+          "language": "English",
           "is_cws": false
         },
         {
@@ -16635,46 +16634,6 @@
         }
       ],
       "phone": "671-637-1067/671-637-5538",
-      "email": null
-    },
-    {
-      "id": "loc-hagatna-ext",
-      "district_id": "dist-marianas-islands",
-      "district_name": "Micronesia",
-      "district_slug": "marianas-islands",
-      "name": "Hagatna Ext (Mangilao)",
-      "slug": "hagatna-ext",
-      "kind": "extension",
-      "address": "Temporarily using Mangilao's venue_, Castle Mall_, 130 University Drive Unit 11-13, Mangilao, 96913, Guam",
-      "latitude": 13.4731805,
-      "longitude": 144.7828563,
-      "languages": [
-        "English"
-      ],
-      "source_updated_at": "2026-10-07T21:35:32.704Z",
-      "schedule": [
-        {
-          "id": "sch-hagatna-ext-4-2000",
-          "locale_id": "loc-hagatna-ext",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "20:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-hagatna-ext-6-2000",
-          "locale_id": "loc-hagatna-ext",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "20:00",
-          "language": "English",
-          "is_cws": false
-        }
-      ],
-      "phone": "671-486-6810",
       "email": null
     },
     {
@@ -35387,7 +35346,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-12-16T20:21:35.894Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
         {
           "id": "sch-yuen-long-hong-kong-4-0900",
@@ -35410,33 +35369,13 @@
           "is_cws": false
         },
         {
-          "id": "sch-yuen-long-hong-kong-6-1000",
-          "locale_id": "loc-yuen-long-hong-kong",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "10:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
           "id": "sch-yuen-long-hong-kong-6-1200",
           "locale_id": "loc-yuen-long-hong-kong",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
           "start_time": "12:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-yuen-long-hong-kong-0-0800",
-          "locale_id": "loc-yuen-long-hong-kong",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:00",
-          "language": "Tagalog",
+          "language": "English",
           "is_cws": false
         },
         {
@@ -48915,7 +48854,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-11-15T02:03:02.173Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
         {
           "id": "sch-swindon-2-2000",
@@ -48938,7 +48877,7 @@
           "is_cws": false
         }
       ],
-      "phone": "0044-742-983-2840",
+      "phone": "+44 788 625 9751",
       "email": null
     },
     {
@@ -53455,14 +53394,14 @@
       "name": "Napoli/Naples",
       "slug": "napoli-italy",
       "kind": "local_congregation",
-      "address": "Via Ignacio, Palconieri, Napoli, 80100, Italy",
+      "address": "Via Ignazio, Palconieri, Napoli, 80100, Italy",
       "latitude": 40.869434,
       "longitude": 14.268936,
       "languages": [
         "Tagalog",
         "Italian"
       ],
-      "source_updated_at": "2026-12-16T20:21:35.894Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
         {
           "id": "sch-napoli-italy-4-1900",
@@ -226157,25 +226096,25 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-16T20:21:35.894Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
         {
-          "id": "sch-dolores-porac-1-4-0530",
+          "id": "sch-dolores-porac-1-4-0600",
           "locale_id": "loc-dolores-porac-1",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "05:30",
+          "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-dolores-porac-1-4-1900",
+          "id": "sch-dolores-porac-1-4-1800",
           "locale_id": "loc-dolores-porac-1",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "19:00",
+          "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -498259,18 +498198,8 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-17T11:18:29.735Z",
       "schedule": [
-        {
-          "id": "sch-dona-juana-ext-3-0530",
-          "locale_id": "loc-dona-juana-ext",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "05:30",
-          "language": "Tagalog",
-          "is_cws": false
-        },
         {
           "id": "sch-dona-juana-ext-3-1830",
           "locale_id": "loc-dona-juana-ext",
@@ -498292,16 +498221,6 @@
           "is_cws": false
         },
         {
-          "id": "sch-dona-juana-ext-6-0800",
-          "locale_id": "loc-dona-juana-ext",
-          "service_type": "CWS",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "08:00",
-          "language": "Tagalog",
-          "is_cws": true
-        },
-        {
           "id": "sch-dona-juana-ext-6-1800",
           "locale_id": "loc-dona-juana-ext",
           "service_type": "Worship",
@@ -498310,6 +498229,16 @@
           "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-dona-juana-ext-0-0830",
+          "locale_id": "loc-dona-juana-ext",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "08:30",
+          "language": "Tagalog",
+          "is_cws": true
         }
       ],
       "phone": null,
@@ -562809,17 +562738,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-17T02:35:53.306Z",
+  "last_updated": "2026-12-17T11:18:29.825Z",
   "last_sync": {
-    "finished_at": "2026-12-17T02:35:53.306Z",
+    "finished_at": "2026-12-17T11:18:29.825Z",
     "trigger": "cli",
     "status": "partial",
-    "message": "Checked 8,805 locales: 22 changed; 1 pages kept their previous data.",
-    "locales_total": 8805,
-    "updated": 20,
-    "added": 1,
+    "message": "Checked 8,804 locales: 7 changed; 1 pages kept their previous data.",
+    "locales_total": 8804,
+    "updated": 6,
+    "added": 0,
     "removed": 1,
     "fetch_failures": 1,
-    "duration_ms": 2075526
+    "duration_ms": 1997781
   }
 }
