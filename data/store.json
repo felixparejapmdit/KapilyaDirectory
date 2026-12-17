@@ -46542,7 +46542,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-17T20:57:00.739Z",
       "schedule": [
         {
           "id": "sch-bristol-england-3-1830",
@@ -46555,8 +46555,8 @@
           "is_cws": false
         }
       ],
-      "phone": "0044-770-378-4830",
-      "email": "elumirjason@yahoo.com"
+      "phone": "+44 77 1566 6824",
+      "email": "joypangeles@gmail.com"
     },
     {
       "id": "loc-cardiff-wales",
@@ -46762,7 +46762,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-17T20:57:00.739Z",
       "schedule": [
         {
           "id": "sch-flintshire-fflint-north-wales-2-1815",
@@ -46795,8 +46795,8 @@
           "is_cws": false
         }
       ],
-      "phone": "0044-788-827-1101",
-      "email": "nathanielangelo4@gmail.com"
+      "phone": "0044-788-827-3313",
+      "email": "joan_francis_martin@yahoo.com"
     },
     {
       "id": "loc-glasgow-scotland",
@@ -418336,19 +418336,8 @@
         "Visayan",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-17T20:57:00.739Z",
       "schedule": [
-        {
-          "id": "sch-mabini-ext-4-0530",
-          "locale_id": "loc-mabini-ext",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "05:30",
-          "language": "Visayan",
-          "language2": "Tagalog",
-          "is_cws": false
-        },
         {
           "id": "sch-mabini-ext-4-1800",
           "locale_id": "loc-mabini-ext",
@@ -418381,17 +418370,6 @@
           "language": "Visayan",
           "language2": "Tagalog",
           "is_cws": true
-        },
-        {
-          "id": "sch-mabini-ext-0-1000",
-          "locale_id": "loc-mabini-ext",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "10:00",
-          "language": "Visayan",
-          "language2": "Tagalog",
-          "is_cws": false
         }
       ],
       "phone": null,
@@ -562738,17 +562716,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-17T11:18:29.825Z",
+  "last_updated": "2026-12-17T20:57:00.821Z",
   "last_sync": {
-    "finished_at": "2026-12-17T11:18:29.825Z",
+    "finished_at": "2026-12-17T20:57:00.821Z",
     "trigger": "cli",
     "status": "partial",
-    "message": "Checked 8,804 locales: 7 changed; 1 pages kept their previous data.",
+    "message": "Checked 8,803 locales: 3 changed; 1 pages kept their previous data.",
     "locales_total": 8804,
-    "updated": 6,
+    "updated": 3,
     "added": 0,
-    "removed": 1,
+    "removed": 0,
     "fetch_failures": 1,
-    "duration_ms": 1997781
+    "duration_ms": 2446689
   }
 }

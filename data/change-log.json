@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-17T11:18:29.962Z",
+ "updated_at": "2026-12-17T20:57:00.975Z",
  "entries": [
+  {
+   "id": "chg-1797541020821-bristol-england",
+   "at": "2026-12-17T20:57:00.821Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bristol-england",
+   "slug": "bristol-england",
+   "name": "Bristol, England GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-britain-north",
+   "district_name": "Britain North",
+   "changes": [
+    {
+     "field": "phone",
+     "old": "0044-770-378-4830",
+     "new": "+44 77 1566 6824"
+    },
+    {
+     "field": "email",
+     "old": "elumirjason@yahoo.com",
+     "new": "joypangeles@gmail.com"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797541020821-flintshire-fflint-north-wales",
+   "at": "2026-12-17T20:57:00.821Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-flintshire-fflint-north-wales",
+   "slug": "flintshire-fflint-north-wales",
+   "name": "Flintshire,Wales",
+   "kind": "local_congregation",
+   "district_id": "dist-britain-north",
+   "district_name": "Britain North",
+   "changes": [
+    {
+     "field": "phone",
+     "old": "0044-788-827-1101",
+     "new": "0044-788-827-3313"
+    },
+    {
+     "field": "email",
+     "old": "nathanielangelo4@gmail.com",
+     "new": "joan_francis_martin@yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797541020821-mabini-ext",
+   "at": "2026-12-17T20:57:00.821Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-mabini-ext",
+   "slug": "mabini-ext",
+   "name": "Mabini",
+   "kind": "local_congregation",
+   "district_id": "dist-davao-del-norte",
+   "district_name": "Davao Del Norte",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · Visayan / Tagalog; Thu 6:00 PM · Visayan / Tagalog; Sun 6:00 AM · Visayan / Tagalog; Sun 8:00 AM · Visayan / Tagalog · CWS; Sun 10:00 AM · Visayan / Tagalog",
+     "new": "Thu 6:00 PM · Visayan / Tagalog; Sun 6:00 AM · Visayan / Tagalog; Sun 8:00 AM · Visayan / Tagalog · CWS",
+     "removed": [
+      "Thu 5:30 AM · Visayan / Tagalog",
+      "Sun 10:00 AM · Visayan / Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1797506309825-dona-juana-ext",
    "at": "2026-12-17T11:18:29.825Z",
