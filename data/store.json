@@ -54792,46 +54792,6 @@
       "email": null
     },
     {
-      "id": "loc-kadikoy-turkey-gws",
-      "district_id": "dist-mediterranean",
-      "district_name": "Mediterranean",
-      "district_slug": "mediterranean",
-      "name": "Kadikoy, Turkey GWS",
-      "slug": "kadikoy-turkey-gws",
-      "kind": "group_worship_service",
-      "address": "114/16 Acibadem, Kadikoy, Istanbul, Turkey",
-      "latitude": 41.00091135658584,
-      "longitude": 29.040475538542882,
-      "languages": [
-        "English"
-      ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
-      "schedule": [
-        {
-          "id": "sch-kadikoy-turkey-gws-3-2000",
-          "locale_id": "loc-kadikoy-turkey-gws",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "20:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-kadikoy-turkey-gws-0-0900",
-          "locale_id": "loc-kadikoy-turkey-gws",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "09:00",
-          "language": "English",
-          "is_cws": false
-        }
-      ],
-      "phone": null,
-      "email": null
-    },
-    {
       "id": "loc-kfarsaba-israel-gws",
       "district_id": "dist-mediterranean",
       "district_name": "Mediterranean",
@@ -239943,7 +239903,7 @@
         "English",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
       "schedule": [
         {
           "id": "sch-clsu-3-1900",
@@ -239972,16 +239932,6 @@
           "day_of_week": 4,
           "day_name": "Thursday",
           "start_time": "19:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-clsu-6-0600",
-          "locale_id": "loc-clsu",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -362301,7 +362251,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
       "schedule": [
         {
           "id": "sch-bobonan-3-1830",
@@ -362334,6 +362284,16 @@
           "is_cws": false
         },
         {
+          "id": "sch-bobonan-6-0900",
+          "locale_id": "loc-bobonan",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "09:00",
+          "language": "Tagalog",
+          "is_cws": true
+        },
+        {
           "id": "sch-bobonan-6-1800",
           "locale_id": "loc-bobonan",
           "service_type": "Worship",
@@ -362352,16 +362312,6 @@
           "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
-        },
-        {
-          "id": "sch-bobonan-0-0800",
-          "locale_id": "loc-bobonan",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:00",
-          "language": "Tagalog",
-          "is_cws": true
         },
         {
           "id": "sch-bobonan-0-1000",
@@ -427374,7 +427324,7 @@
         "Cebuano",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
       "schedule": [
         {
           "id": "sch-mati-3-0600",
@@ -427397,22 +427347,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-mati-6-0600",
-          "locale_id": "loc-mati",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "06:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-mati-6-0900",
+          "id": "sch-mati-6-1600",
           "locale_id": "loc-mati",
           "service_type": "CWS",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "09:00",
+          "start_time": "16:00",
           "language": "Tagalog",
           "is_cws": true
         },
@@ -427424,6 +427364,16 @@
           "day_name": "Saturday",
           "start_time": "18:00",
           "language": "Cebuano",
+          "is_cws": false
+        },
+        {
+          "id": "sch-mati-0-0600",
+          "locale_id": "loc-mati",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "06:00",
+          "language": "English",
           "is_cws": false
         }
       ],
@@ -544387,7 +544337,7 @@
         "Ilonggo",
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
       "schedule": [
         {
           "id": "sch-san-juan-5-4-0540",
@@ -544396,17 +544346,6 @@
           "day_of_week": 4,
           "day_name": "Thursday",
           "start_time": "05:40",
-          "language": "Ilonggo",
-          "language2": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-san-juan-5-4-1740",
-          "locale_id": "loc-san-juan-5",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "17:40",
           "language": "Ilonggo",
           "language2": "Tagalog",
           "is_cws": false
@@ -561090,27 +561029,27 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-10-08T11:41:18.698Z",
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
       "phone": null,
       "email": null,
       "schedule": [
         {
-          "id": "sch-laguile-gws-3-1800",
+          "id": "sch-laguile-gws-3-1900",
           "locale_id": "loc-laguile-gws",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "18:00",
+          "start_time": "19:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-laguile-gws-0-0800",
+          "id": "sch-laguile-gws-0-1800",
           "locale_id": "loc-laguile-gws",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "18:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -562642,6 +562581,94 @@
           "is_cws": false
         }
       ]
+    },
+    {
+      "id": "loc-pampang-ext",
+      "district_id": "dist-pampanga-north",
+      "name": "Pampang Ext.",
+      "slug": "pampang-ext",
+      "kind": "extension",
+      "address": "Lot 15 Block 2 Brgy. Pampang, Angeles City, Pampanga, 2009, Philippines",
+      "latitude": 15.145885980841067,
+      "longitude": 120.5764525095479,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-18T10:49:31.185Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-pampang-ext-3-0600",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-4-0600",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-4-1800",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-6-0600",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-6-1600",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "16:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-0-0600",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-pampang-ext-0-0930",
+          "locale_id": "loc-pampang-ext",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "09:30",
+          "language": "Tagalog",
+          "is_cws": true
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -562736,17 +562763,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-18T01:58:10.170Z",
+  "last_updated": "2026-12-18T10:49:31.281Z",
   "last_sync": {
-    "finished_at": "2026-12-18T01:58:10.170Z",
+    "finished_at": "2026-12-18T10:49:31.281Z",
     "trigger": "cli",
     "status": "partial",
-    "message": "Checked 8,803 locales: 7 changed; 1 pages kept their previous data.",
+    "message": "Checked 8,803 locales: 7 changed; 2 pages kept their previous data.",
     "locales_total": 8804,
-    "updated": 7,
-    "added": 0,
-    "removed": 0,
-    "fetch_failures": 1,
-    "duration_ms": 2742864
+    "updated": 5,
+    "added": 1,
+    "removed": 1,
+    "fetch_failures": 2,
+    "duration_ms": 1863499
   }
 }

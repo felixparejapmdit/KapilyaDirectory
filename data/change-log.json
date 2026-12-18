@@ -1,6 +1,199 @@
 {
- "updated_at": "2026-12-18T01:58:10.501Z",
+ "updated_at": "2026-12-18T10:49:31.434Z",
  "entries": [
+  {
+   "id": "chg-1797590971281-bobonan",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bobonan",
+   "slug": "bobonan",
+   "name": "Bobonan",
+   "kind": "local_congregation",
+   "district_id": "dist-pangasinan-east",
+   "district_name": "Urdaneta City, Pangasinan",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 6:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 6:30 PM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sun 8:00 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sat 9:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-clsu",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-clsu",
+   "slug": "clsu",
+   "name": "CLSU",
+   "kind": "local_congregation",
+   "district_id": "dist-nueva-ecija-north",
+   "district_name": "San Jose City, Nueva Ecija",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:00 PM · English; Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · English; Sun 6:00 AM · Tagalog; Sun 9:00 AM · Tagalog · CWS",
+     "new": "Wed 7:00 PM · English; Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · English; Sun 6:00 AM · Tagalog; Sun 9:00 AM · Tagalog · CWS",
+     "removed": [
+      "Sat 6:00 AM · Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-kadikoy-turkey-gws",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "removed",
+   "locale_id": "loc-kadikoy-turkey-gws",
+   "slug": "kadikoy-turkey-gws",
+   "name": "Kadikoy, Turkey GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-mediterranean",
+   "district_name": "Mediterranean",
+   "changes": [
+    {
+     "field": "address",
+     "old": "114/16 Acibadem, Kadikoy, Istanbul, Turkey",
+     "new": null
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 8:00 PM · English; Sun 9:00 AM · English",
+     "new": null,
+     "removed": [
+      "Wed 8:00 PM · English",
+      "Sun 9:00 AM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-laguile-gws",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-laguile-gws",
+   "slug": "laguile-gws",
+   "name": "Laguile GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-batangas",
+   "district_name": "Batangas",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Tagalog; Sun 8:00 AM · Tagalog",
+     "new": "Wed 7:00 PM · Tagalog; Sun 6:00 PM · Tagalog",
+     "removed": [
+      "Wed 6:00 PM · Tagalog",
+      "Sun 8:00 AM · Tagalog"
+     ],
+     "added": [
+      "Wed 7:00 PM · Tagalog",
+      "Sun 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-mati",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-mati",
+   "slug": "mati",
+   "name": "Mati",
+   "kind": "local_congregation",
+   "district_id": "dist-davao-oriental",
+   "district_name": "Davao Oriental",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 AM · English; Wed 6:30 PM · Cebuano; Sat 6:00 AM · English; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Cebuano",
+     "new": "Wed 6:00 AM · English; Wed 6:30 PM · Cebuano; Sat 4:00 PM · Tagalog · CWS; Sat 6:00 PM · Cebuano; Sun 6:00 AM · English",
+     "removed": [
+      "Sat 6:00 AM · English",
+      "Sat 9:00 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sat 4:00 PM · Tagalog · CWS",
+      "Sun 6:00 AM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-pampang-ext",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-pampang-ext",
+   "slug": "pampang-ext",
+   "name": "Pampang Ext.",
+   "kind": "extension",
+   "district_id": "dist-pampanga-north",
+   "district_name": "Pampanga North",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Lot 15 Block 2 Brgy. Pampang, Angeles City, Pampanga, 2009, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "15.14589, 120.57645"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 6:00 AM · Tagalog; Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 4:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 9:30 AM · Tagalog · CWS",
+     "removed": [],
+     "added": [
+      "Wed 6:00 AM · Tagalog",
+      "Thu 6:00 AM · Tagalog",
+      "Thu 6:00 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog",
+      "Sat 4:00 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 9:30 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797590971281-san-juan-5",
+   "at": "2026-12-18T10:49:31.281Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-san-juan-5",
+   "slug": "san-juan-5",
+   "name": "San Juan",
+   "kind": "local_congregation",
+   "district_id": "dist-capiz",
+   "district_name": "Capiz",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:40 AM · Ilonggo / Tagalog; Thu 5:40 PM · Ilonggo / Tagalog; Sun 6:00 AM · Ilonggo / Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "new": "Thu 5:40 AM · Ilonggo / Tagalog; Sun 6:00 AM · Ilonggo / Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "removed": [
+      "Thu 5:40 PM · Ilonggo / Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1797559090170-anahao",
    "at": "2026-12-18T01:58:10.170Z",
