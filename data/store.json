@@ -4768,13 +4768,13 @@
       "name": "Falconridge",
       "slug": "calgary-north-alberta",
       "kind": "local_congregation",
-      "address": "Alberta Paramount College_, 2323 32 Ave NE, #100, Calgary, T2E 6Z3, Canada",
-      "latitude": 51.081086139665125,
-      "longitude": -114.00698215920701,
+      "address": "FAlconridge/Castleridge Community Association, 95 Falshire Drive, NE, Calgary, AB T3J 1P7, Canada",
+      "latitude": 51.105346582161495,
+      "longitude": 113.94631087653345,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-12-17T11:18:29.735Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
           "id": "sch-calgary-north-alberta-2-1945",
@@ -4827,8 +4827,8 @@
           "is_cws": true
         }
       ],
-      "phone": "403-401-5367",
-      "email": "roy.abo@avmax.com"
+      "phone": "403-437-3090",
+      "email": null
     },
     {
       "id": "loc-forest-heightsalberta",
@@ -12994,13 +12994,13 @@
       "name": "Sault Ste Marie, Ontario",
       "slug": "sault-ste-marie-ontario-gws",
       "kind": "local_congregation",
-      "address": "112 Oryme, Avenue, Sault Ste Marie, Ontario, P6B 4C4, Canada",
-      "latitude": 46.53129436710714,
-      "longitude": -84.32090045826239,
+      "address": "320 Queen St. E, Sault Ste Marie, Ontario, P6B 4C4, Canada",
+      "latitude": 46.513363842652495,
+      "longitude": -84.33518560235584,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-12-16T20:21:35.894Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
           "id": "sch-sault-ste-marie-ontario-gws-4-0530",
@@ -164519,7 +164519,7 @@
         "Cebuano",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
           "id": "sch-sta-cruz-4-0530",
@@ -164533,15 +164533,25 @@
           "is_cws": false
         },
         {
-          "id": "sch-sta-cruz-4-1800",
+          "id": "sch-sta-cruz-4-1830",
           "locale_id": "loc-sta-cruz",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:00",
+          "start_time": "18:30",
           "language": "Tagalog",
           "language2": "Tagalog Sign",
           "is_cws": false
+        },
+        {
+          "id": "sch-sta-cruz-6-0800",
+          "locale_id": "loc-sta-cruz",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "08:00",
+          "language": "Tagalog",
+          "is_cws": true
         },
         {
           "id": "sch-sta-cruz-0-0600",
@@ -164553,16 +164563,6 @@
           "language": "Tagalog",
           "language2": "Cebuano",
           "is_cws": false
-        },
-        {
-          "id": "sch-sta-cruz-0-0800",
-          "locale_id": "loc-sta-cruz",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "08:00",
-          "language": "Tagalog",
-          "is_cws": true
         },
         {
           "id": "sch-sta-cruz-0-1000",
@@ -241403,15 +241403,15 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
-          "id": "sch-pantabangan-3-1800",
+          "id": "sch-pantabangan-3-1830",
           "locale_id": "loc-pantabangan",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "18:00",
+          "start_time": "18:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -241426,12 +241426,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-pantabangan-4-1800",
+          "id": "sch-pantabangan-4-1830",
           "locale_id": "loc-pantabangan",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:00",
+          "start_time": "18:30",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -242499,8 +242499,18 @@
         "Tagalog",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
+        {
+          "id": "sch-munoz-1-3-1830",
+          "locale_id": "loc-munoz-1",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
         {
           "id": "sch-munoz-1-4-0530",
           "locale_id": "loc-munoz-1",
@@ -242522,14 +242532,24 @@
           "is_cws": false
         },
         {
-          "id": "sch-munoz-1-4-1830",
+          "id": "sch-munoz-1-4-1900",
           "locale_id": "loc-munoz-1",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:30",
+          "start_time": "19:00",
           "language": "Tagalog",
           "language2": "Tagalog Sign",
+          "is_cws": false
+        },
+        {
+          "id": "sch-munoz-1-6-0630",
+          "locale_id": "loc-munoz-1",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:30",
+          "language": "Tagalog",
           "is_cws": false
         },
         {
@@ -255636,25 +255656,25 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
-          "id": "sch-san-lorenzo-2-4-0600",
+          "id": "sch-san-lorenzo-2-3-1900",
           "locale_id": "loc-san-lorenzo-2",
           "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "06:00",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "19:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-san-lorenzo-2-4-1830",
+          "id": "sch-san-lorenzo-2-4-1900",
           "locale_id": "loc-san-lorenzo-2",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:30",
+          "start_time": "19:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -497136,7 +497156,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-17T02:35:53.240Z",
+      "source_updated_at": "2026-12-18T01:58:10.099Z",
       "schedule": [
         {
           "id": "sch-anahao-4-0530",
@@ -497169,24 +497189,24 @@
           "is_cws": false
         },
         {
-          "id": "sch-anahao-0-0600",
-          "locale_id": "loc-anahao",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "06:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-anahao-0-0800",
+          "id": "sch-anahao-6-0800",
           "locale_id": "loc-anahao",
           "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
+          "day_of_week": 6,
+          "day_name": "Saturday",
           "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": true
+        },
+        {
+          "id": "sch-anahao-6-1800",
+          "locale_id": "loc-anahao",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
         }
       ],
       "phone": null,
@@ -562716,17 +562736,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-17T20:57:00.821Z",
+  "last_updated": "2026-12-18T01:58:10.170Z",
   "last_sync": {
-    "finished_at": "2026-12-17T20:57:00.821Z",
+    "finished_at": "2026-12-18T01:58:10.170Z",
     "trigger": "cli",
     "status": "partial",
-    "message": "Checked 8,803 locales: 3 changed; 1 pages kept their previous data.",
+    "message": "Checked 8,803 locales: 7 changed; 1 pages kept their previous data.",
     "locales_total": 8804,
-    "updated": 3,
+    "updated": 7,
     "added": 0,
     "removed": 0,
     "fetch_failures": 1,
-    "duration_ms": 2446689
+    "duration_ms": 2742864
   }
 }
