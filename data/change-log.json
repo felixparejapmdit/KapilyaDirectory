@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-18T10:49:31.434Z",
+ "updated_at": "2026-12-18T20:49:04.924Z",
  "entries": [
+  {
+   "id": "chg-1797626944782-san-antonio-gws",
+   "at": "2026-12-18T20:49:04.782Z",
+   "source": "cli",
+   "action": "removed",
+   "locale_id": "loc-san-antonio-gws",
+   "slug": "san-antonio-gws",
+   "name": "San Antonio GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-surigao-del-sur",
+   "district_name": "Bislig City, Surigao Del Sur",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Brgy. San Antonio, Bislig City, Surigao del Sur, 8311, Philippines",
+     "new": null
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Cebuano; Sat 6:00 PM · Cebuano",
+     "new": null,
+     "removed": [
+      "Wed 6:00 PM · Cebuano",
+      "Sat 6:00 PM · Cebuano"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1797590971281-bobonan",
    "at": "2026-12-18T10:49:31.281Z",
