@@ -164479,8 +164479,18 @@
         "Cebuano",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-12-18T01:58:10.099Z",
+      "source_updated_at": "2026-12-20T16:04:07.901Z",
       "schedule": [
+        {
+          "id": "sch-sta-cruz-3-1830",
+          "locale_id": "loc-sta-cruz",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
         {
           "id": "sch-sta-cruz-4-0530",
           "locale_id": "loc-sta-cruz",
@@ -164512,6 +164522,16 @@
           "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": true
+        },
+        {
+          "id": "sch-sta-cruz-6-1800",
+          "locale_id": "loc-sta-cruz",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
         },
         {
           "id": "sch-sta-cruz-0-0600",
@@ -562671,17 +562691,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-20T10:37:25.041Z",
+  "last_updated": "2026-12-20T16:04:07.995Z",
   "last_sync": {
-    "finished_at": "2026-12-20T10:37:25.041Z",
+    "finished_at": "2026-12-20T16:04:07.995Z",
     "trigger": "cli",
     "status": "success",
     "message": "Checked 8,803 locales: 1 changed.",
     "locales_total": 8803,
-    "updated": 0,
-    "added": 1,
+    "updated": 1,
+    "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 2596195
+    "duration_ms": 1912884
   }
 }
