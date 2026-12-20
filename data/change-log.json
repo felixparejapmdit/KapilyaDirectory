@@ -1,6 +1,40 @@
 {
- "updated_at": "2026-12-19T10:23:07.445Z",
+ "updated_at": "2026-12-20T10:37:25.166Z",
  "entries": [
+  {
+   "id": "chg-1797763045041-sta-cruz-dako-ng-ocaw",
+   "at": "2026-12-20T10:37:25.041Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-sta-cruz-dako-ng-ocaw",
+   "slug": "sta-cruz-dako-ng-ocaw",
+   "name": "Sta Cruz - dako ng Ocaw",
+   "kind": "local_congregation",
+   "district_id": "dist-agusan-del-sur",
+   "district_name": "Agusan Del Sur",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Sito Ocaw Novele, Rosario, Agusan Del Sur, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "8.35092, 125.97200"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 6:30 PM · Tagalog; Sat 2:00 PM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 6:30 PM · Tagalog",
+      "Sat 2:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1797675787295-bunlalacao",
    "at": "2026-12-19T10:23:07.295Z",

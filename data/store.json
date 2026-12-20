@@ -562539,6 +562539,44 @@
           "is_cws": true
         }
       ]
+    },
+    {
+      "id": "loc-sta-cruz-dako-ng-ocaw",
+      "district_id": "dist-agusan-del-sur",
+      "name": "Sta Cruz - dako ng Ocaw",
+      "slug": "sta-cruz-dako-ng-ocaw",
+      "kind": "local_congregation",
+      "address": "Sito Ocaw Novele, Rosario, Agusan Del Sur, Philippines",
+      "latitude": 8.350921400193311,
+      "longitude": 125.97200364266938,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-20T10:37:24.970Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-sta-cruz-dako-ng-ocaw-3-1830",
+          "locale_id": "loc-sta-cruz-dako-ng-ocaw",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "18:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-sta-cruz-dako-ng-ocaw-6-1400",
+          "locale_id": "loc-sta-cruz-dako-ng-ocaw",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "14:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -562633,17 +562671,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-19T10:23:07.295Z",
+  "last_updated": "2026-12-20T10:37:25.041Z",
   "last_sync": {
-    "finished_at": "2026-12-19T10:23:07.295Z",
+    "finished_at": "2026-12-20T10:37:25.041Z",
     "trigger": "cli",
-    "status": "partial",
-    "message": "Checked 8,802 locales: 2 changed; 1 pages kept their previous data.",
-    "locales_total": 8802,
-    "updated": 1,
-    "added": 0,
-    "removed": 1,
-    "fetch_failures": 1,
-    "duration_ms": 1904498
+    "status": "success",
+    "message": "Checked 8,803 locales: 1 changed.",
+    "locales_total": 8803,
+    "updated": 0,
+    "added": 1,
+    "removed": 0,
+    "fetch_failures": 0,
+    "duration_ms": 2596195
   }
 }
