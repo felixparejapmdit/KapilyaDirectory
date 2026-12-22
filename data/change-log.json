@@ -1,6 +1,327 @@
 {
- "updated_at": "2026-12-20T16:04:08.144Z",
+ "updated_at": "2026-12-22T11:32:29.256Z",
  "entries": [
+  {
+   "id": "chg-1797939149113-aurora-hill",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-aurora-hill",
+   "slug": "aurora-hill",
+   "name": "Aurora Hill",
+   "kind": "local_congregation",
+   "district_id": "dist-benguet",
+   "district_name": "Benguet",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · English; Thu 7:00 PM · Tagalog; Sun 6:00 AM · English; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:30 AM · Tagalog; Thu 7:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Thu 5:30 AM · English",
+      "Sun 6:00 AM · English"
+     ],
+     "added": [
+      "Thu 5:30 AM · Tagalog",
+      "Sun 6:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-lucban",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-lucban",
+   "slug": "lucban",
+   "name": "Lucban",
+   "kind": "local_congregation",
+   "district_id": "dist-quezon-west",
+   "district_name": "Quezon",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 7:30 PM · Tagalog / Tagalog Sign; Sat 3:00 PM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog / Tagalog Sign",
+     "new": "Wed 6:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 7:30 PM · Tagalog / Tagalog Sign; Sat 3:00 PM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog / Tagalog Sign",
+     "removed": [
+      "Thu 4:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-marcos-highway",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-marcos-highway",
+   "slug": "marcos-highway",
+   "name": "Marcos Highway",
+   "kind": "local_congregation",
+   "district_id": "dist-benguet",
+   "district_name": "Benguet",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 5:45 AM · Tagalog; Wed 6:30 PM · Tagalog; Thu 5:45 AM · Tagalog; Thu 3:00 PM · English; Thu 6:30 PM · Tagalog; Sat 6:00 AM · English; Sat 2:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 5:30 AM · Tagalog; Wed 6:30 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 3:00 PM · English; Thu 6:30 PM · Tagalog; Sat 6:00 AM · English; Sat 2:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 5:45 AM · Tagalog",
+      "Thu 5:45 AM · Tagalog"
+     ],
+     "added": [
+      "Wed 5:30 AM · Tagalog",
+      "Thu 5:30 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-metrogate",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-metrogate",
+   "slug": "metrogate",
+   "name": "Metrogate",
+   "kind": "local_congregation",
+   "district_id": "dist-bulacan-south",
+   "district_name": "Bulacan South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · English; Thu 7:00 PM · Tagalog; Sat 6:00 AM · English; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "new": "Thu 5:45 AM · English; Thu 7:00 PM · Tagalog; Sun 6:00 AM · English; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sat 6:00 AM · English",
+      "Sun 6:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sun 6:00 AM · English",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-new-bataan",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-new-bataan",
+   "slug": "new-bataan",
+   "name": "New Bataan",
+   "kind": "local_congregation",
+   "district_id": "dist-compostela-valley",
+   "district_name": "Davao De Oro",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:00 AM · Cebuano / Tagalog; Thu 6:30 PM · Cebuano / Tagalog; Sat 6:00 AM · Cebuano / Tagalog; Sun 6:00 AM · Cebuano / Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "new": "Thu 5:00 AM · Cebuano / Tagalog; Thu 6:30 PM · Cebuano / Tagalog; Sat 6:00 AM · Cebuano / Tagalog; Sat 3:00 PM · Tagalog · CWS; Sun 6:00 AM · Cebuano / Tagalog",
+     "removed": [
+      "Sun 8:30 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sat 3:00 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-oquendo-ext",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-oquendo-ext",
+   "slug": "oquendo-ext",
+   "name": "Oquendo Ext.",
+   "kind": "extension",
+   "district_id": "dist-western-samar",
+   "district_name": "Western Samar",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 PM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Wed 6:00 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "removed": [
+      "Thu 6:00 PM · Tagalog",
+      "Sun 10:00 AM · Tagalog"
+     ],
+     "added": [
+      "Wed 6:00 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-saint-joseph",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-saint-joseph",
+   "slug": "saint-joseph",
+   "name": "Saint Joseph",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-south",
+   "district_name": "Metro Manila South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 12:00 AM · Tagalog · CWS; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:00 PM · English; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · English; Sun 12:00 AM · Tagalog · CWS; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 7:00 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 7:00 PM · English",
+      "Sat 6:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-san-jose-oras-gws",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-san-jose-oras-gws",
+   "slug": "san-jose-oras-gws",
+   "name": "San Jose Oras GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-camarines-southeast",
+   "district_name": "Iriga City, Camarines Sur",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "new": "Wed 6:00 PM · Tagalog; Sat 4:00 PM · Tagalog",
+     "removed": [
+      "Sat 6:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 4:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-las-ud-norte-gws",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-las-ud-norte-gws",
+   "slug": "las-ud-norte-gws",
+   "name": "San Juan East GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-agoo-la-union",
+   "district_name": "Agoo, La Union",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Las-ud Norte GWS",
+     "new": "San Juan East GWS"
+    },
+    {
+     "field": "address",
+     "old": "Las-ud Norte, San Juan East, Aringay, Launion, 2502, Philippines",
+     "new": "Las-ud Norte, Aringay, Launion, 2502, Philippines"
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 1:00 PM · Tagalog; Sat 10:00 AM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Sat 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 1:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 6:30 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-sta-cruz-2",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sta-cruz-2",
+   "slug": "sta-cruz-2",
+   "name": "Sta Cruz",
+   "kind": "local_congregation",
+   "district_id": "dist-davao-del-sur",
+   "district_name": "Davao Del Sur",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 6:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog",
+     "removed": [
+      "Sun 10:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sat 6:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-sto-tomas-6",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sto-tomas-6",
+   "slug": "sto-tomas-6",
+   "name": "Sto Tomas",
+   "kind": "local_congregation",
+   "district_id": "dist-nueva-ecija-north",
+   "district_name": "San Jose City, Nueva Ecija",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 5:30 AM · Tagalog; Wed 6:30 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 6:30 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:30 AM · Tagalog; Thu 6:30 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 5:30 AM · Tagalog",
+      "Wed 6:30 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog",
+      "Sat 6:00 PM · Tagalog"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1797939149113-takut",
+   "at": "2026-12-22T11:32:29.113Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-takut",
+   "slug": "takut",
+   "name": "Takut",
+   "kind": "local_congregation",
+   "district_id": "dist-western-samar",
+   "district_name": "Western Samar",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 PM · Tagalog; Sat 8:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog",
+     "new": "Thu 6:30 PM · Tagalog; Sat 8:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog",
+     "removed": [
+      "Thu 6:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 6:30 PM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1797782647995-sta-cruz",
    "at": "2026-12-20T16:04:07.995Z",
