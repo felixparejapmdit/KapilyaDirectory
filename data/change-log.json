@@ -1,6 +1,290 @@
 {
- "updated_at": "2026-12-22T11:32:29.256Z",
+ "updated_at": "2026-12-23T02:29:36.847Z",
  "entries": [
+  {
+   "id": "chg-1797992976698-sibulan-dako-ng-balugo",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sibulan-dako-ng-balugo",
+   "slug": "sibulan-dako-ng-balugo",
+   "name": "Balugo GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-negros-oriental",
+   "district_name": "Negros Oriental",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Sibulan - dako ng Balugo",
+     "new": "Balugo GWS"
+    },
+    {
+     "field": "kind",
+     "old": "Local congregation",
+     "new": "Group Worship Service (GWS)"
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-banaba-cerca",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-banaba-cerca",
+   "slug": "banaba-cerca",
+   "name": "Banaba Cerca",
+   "kind": "local_congregation",
+   "district_id": "dist-trece-martires-city-cavite",
+   "district_name": "Trece Martires City, Cavite",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 8:00 PM · Tagalog; Thu 5:30 AM · Tagalog; Thu 8:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:30 AM · Tagalog; Thu 8:00 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "removed": [
+      "Wed 8:00 PM · Tagalog",
+      "Sun 8:00 AM · Tagalog · CWS",
+      "Sun 10:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sun 8:30 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-concepcion-gws-1",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-concepcion-gws-1",
+   "slug": "concepcion-gws-1",
+   "name": "Concepcion",
+   "kind": "local_congregation",
+   "district_id": "dist-pangasinan-southeast",
+   "district_name": "Rosales, Pangasinan",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Sat 3:30 PM · Tagalog · CWS; Sat 6:00 PM · Tagalog",
+     "removed": [],
+     "added": [
+      "Sat 3:30 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-dapla-ext",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-dapla-ext",
+   "slug": "dapla-ext",
+   "name": "Dapla",
+   "kind": "local_congregation",
+   "district_id": "dist-zambales-north",
+   "district_name": "Zambales North",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Sat 6:00 PM · Tagalog; Sat 8:30 PM · Tagalog · CWS",
+     "new": "Wed 6:45 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 9:00 AM · Tagalog · CWS",
+     "removed": [
+      "Wed 6:30 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog",
+      "Sat 8:30 PM · Tagalog · CWS"
+     ],
+     "added": [
+      "Wed 6:45 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 9:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-fvr",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-fvr",
+   "slug": "fvr",
+   "name": "FVR",
+   "kind": "local_congregation",
+   "district_id": "dist-sarangani",
+   "district_name": "Sarangani",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 6:45 PM · Tagalog; Sat 4:00 PM · Tagalog; Sat 7:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "new": "Thu 5:30 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 7:00 PM · Tagalog; Sat 4:00 PM · Tagalog; Sat 7:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:30 AM · Tagalog · CWS",
+     "removed": [
+      "Thu 6:45 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 7:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-basag-gws",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-basag-gws",
+   "slug": "basag-gws",
+   "name": "Glamang - Dako ng Basag",
+   "kind": "local_congregation",
+   "district_id": "dist-sarangani",
+   "district_name": "Sarangani",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS",
+     "new": "Thu 6:00 PM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sun 6:00 AM · Tagalog"
+     ],
+     "added": [
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-hugo-perez-golden-horizon",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-hugo-perez-golden-horizon",
+   "slug": "hugo-perez-golden-horizon",
+   "name": "Golden Horizon",
+   "kind": "local_congregation",
+   "district_id": "dist-trece-martires-city-cavite",
+   "district_name": "Trece Martires City, Cavite",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 AM · Tagalog; Wed 7:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Wed 6:00 AM · Tagalog; Wed 7:45 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 7:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 7:45 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-hillsview-royale-ext",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-hillsview-royale-ext",
+   "slug": "hillsview-royale-ext",
+   "name": "Hillsview Royale Ext.",
+   "kind": "extension",
+   "district_id": "dist-trece-martires-city-cavite",
+   "district_name": "Trece Martires City, Cavite",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:45 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 4:00 PM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog; Sun 2:00 PM · Tagalog",
+     "new": "Wed 7:45 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 9:00 AM · Tagalog · CWS; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Thu 7:45 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-jf-del-rosario",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-jf-del-rosario",
+   "slug": "jf-del-rosario",
+   "name": "J.F Del Rosario",
+   "kind": "local_congregation",
+   "district_id": "dist-trece-martires-city-cavite",
+   "district_name": "Trece Martires City, Cavite",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:00 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog; Sun 2:00 PM · Tagalog",
+     "new": "Wed 7:45 PM · Tagalog; Thu 6:00 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 7:45 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Wed 6:00 PM · Tagalog",
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 7:45 PM · Tagalog",
+      "Thu 4:00 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-lumakil-gws",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-lumakil-gws",
+   "slug": "lumakil-gws",
+   "name": "Lumakil GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-sarangani",
+   "district_name": "Sarangani",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 6:00 PM · Tagalog; Fri 6:00 PM · Tagalog",
+     "new": "Tue 6:30 PM · Tagalog; Fri 6:30 PM · Tagalog",
+     "removed": [
+      "Tue 6:00 PM · Tagalog",
+      "Fri 6:00 PM · Tagalog"
+     ],
+     "added": [
+      "Tue 6:30 PM · Tagalog",
+      "Fri 6:30 PM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1797992976698-saint-joseph",
+   "at": "2026-12-23T02:29:36.698Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-saint-joseph",
+   "slug": "saint-joseph",
+   "name": "Saint Joseph",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-south",
+   "district_name": "Metro Manila South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:00 PM · English; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · English; Sun 12:00 AM · Tagalog · CWS; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Wed 7:00 PM · English; Thu 6:00 AM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 PM · English; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog; Sun 12:00 PM · Tagalog · CWS",
+     "removed": [
+      "Sun 12:00 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sun 12:00 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1797939149113-aurora-hill",
    "at": "2026-12-22T11:32:29.113Z",

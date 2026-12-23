@@ -254255,35 +254255,35 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
-          "id": "sch-dapla-ext-3-1830",
+          "id": "sch-dapla-ext-3-1845",
           "locale_id": "loc-dapla-ext",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "18:30",
+          "start_time": "18:45",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-dapla-ext-6-1800",
+          "id": "sch-dapla-ext-0-0600",
           "locale_id": "loc-dapla-ext",
           "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "18:00",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-dapla-ext-6-2030",
+          "id": "sch-dapla-ext-0-0900",
           "locale_id": "loc-dapla-ext",
           "service_type": "CWS",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "20:30",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "09:00",
           "language": "Tagalog",
           "is_cws": true
         }
@@ -270998,7 +270998,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-fvr-4-0530",
@@ -271021,12 +271021,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-fvr-4-1845",
+          "id": "sch-fvr-4-1900",
           "locale_id": "loc-fvr",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "18:45",
+          "start_time": "19:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -271248,7 +271248,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-basag-gws-4-1800",
@@ -271261,16 +271261,6 @@
           "is_cws": false
         },
         {
-          "id": "sch-basag-gws-0-0600",
-          "locale_id": "loc-basag-gws",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "06:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
           "id": "sch-basag-gws-0-0800",
           "locale_id": "loc-basag-gws",
           "service_type": "CWS",
@@ -271279,6 +271269,16 @@
           "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": true
+        },
+        {
+          "id": "sch-basag-gws-0-1000",
+          "locale_id": "loc-basag-gws",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
         }
       ],
       "phone": null,
@@ -271761,25 +271761,25 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
-          "id": "sch-lumakil-gws-2-1800",
+          "id": "sch-lumakil-gws-2-1830",
           "locale_id": "loc-lumakil-gws",
           "service_type": "Worship",
           "day_of_week": 2,
           "day_name": "Tuesday",
-          "start_time": "18:00",
+          "start_time": "18:30",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-lumakil-gws-5-1800",
+          "id": "sch-lumakil-gws-5-1830",
           "locale_id": "loc-lumakil-gws",
           "service_type": "Worship",
           "day_of_week": 5,
           "day_name": "Friday",
-          "start_time": "18:00",
+          "start_time": "18:30",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -296981,9 +296981,9 @@
       "district_id": "dist-negros-oriental",
       "district_name": "Negros Oriental",
       "district_slug": "negros-oriental",
-      "name": "Sibulan - dako ng Balugo",
+      "name": "Balugo GWS",
       "slug": "sibulan-dako-ng-balugo",
-      "kind": "local_congregation",
+      "kind": "group_worship_service",
       "address": "Balagu Rd, Sibulan, Negros Oriental, 6201, Philippines",
       "latitude": 9.352381655026004,
       "longitude": 123.23455732223184,
@@ -296991,7 +296991,7 @@
         "Tagalog",
         "Visayan"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-sibulan-dako-ng-balugo-3-1830",
@@ -354199,7 +354199,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-concepcion-gws-1-3-1830",
@@ -354210,6 +354210,16 @@
           "start_time": "18:30",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-concepcion-gws-1-6-1530",
+          "locale_id": "loc-concepcion-gws-1",
+          "service_type": "CWS",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "15:30",
+          "language": "Tagalog",
+          "is_cws": true
         },
         {
           "id": "sch-concepcion-gws-1-6-1800",
@@ -385768,7 +385778,7 @@
         "English",
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-22T11:32:29.044Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-saint-joseph-3-1900",
@@ -385811,16 +385821,6 @@
           "is_cws": false
         },
         {
-          "id": "sch-saint-joseph-0-0000",
-          "locale_id": "loc-saint-joseph",
-          "service_type": "CWS",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "00:00",
-          "language": "Tagalog",
-          "is_cws": true
-        },
-        {
           "id": "sch-saint-joseph-0-0600",
           "locale_id": "loc-saint-joseph",
           "service_type": "Worship",
@@ -385839,6 +385839,16 @@
           "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-saint-joseph-0-1200",
+          "locale_id": "loc-saint-joseph",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "12:00",
+          "language": "Tagalog",
+          "is_cws": true
         }
       ],
       "phone": null,
@@ -514704,18 +514714,8 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
-        {
-          "id": "sch-banaba-cerca-3-2000",
-          "locale_id": "loc-banaba-cerca",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "20:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
         {
           "id": "sch-banaba-cerca-4-0530",
           "locale_id": "loc-banaba-cerca",
@@ -514757,24 +514757,14 @@
           "is_cws": false
         },
         {
-          "id": "sch-banaba-cerca-0-0800",
+          "id": "sch-banaba-cerca-0-0830",
           "locale_id": "loc-banaba-cerca",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:00",
+          "start_time": "08:30",
           "language": "Tagalog",
           "is_cws": true
-        },
-        {
-          "id": "sch-banaba-cerca-0-1000",
-          "locale_id": "loc-banaba-cerca",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
         }
       ],
       "phone": "046-412-7018/046-443-6843",
@@ -515625,7 +515615,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-hugo-perez-golden-horizon-3-0600",
@@ -515638,12 +515628,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-hugo-perez-golden-horizon-3-1900",
+          "id": "sch-hugo-perez-golden-horizon-3-1945",
           "locale_id": "loc-hugo-perez-golden-horizon",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "19:00",
+          "start_time": "19:45",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -515935,7 +515925,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
           "id": "sch-hillsview-royale-ext-3-1945",
@@ -515964,6 +515954,26 @@
           "day_of_week": 4,
           "day_name": "Thursday",
           "start_time": "16:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-hillsview-royale-ext-4-1945",
+          "locale_id": "loc-hillsview-royale-ext",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "19:45",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-hillsview-royale-ext-6-0600",
+          "locale_id": "loc-hillsview-royale-ext",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -516014,16 +516024,6 @@
           "day_of_week": 0,
           "day_name": "Sunday",
           "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-hillsview-royale-ext-0-1400",
-          "locale_id": "loc-hillsview-royale-ext",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "14:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -516336,15 +516336,15 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T02:29:36.625Z",
       "schedule": [
         {
-          "id": "sch-jf-del-rosario-3-1800",
+          "id": "sch-jf-del-rosario-3-1945",
           "locale_id": "loc-jf-del-rosario",
           "service_type": "Worship",
           "day_of_week": 3,
           "day_name": "Wednesday",
-          "start_time": "18:00",
+          "start_time": "19:45",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -516359,12 +516359,32 @@
           "is_cws": false
         },
         {
+          "id": "sch-jf-del-rosario-4-1600",
+          "locale_id": "loc-jf-del-rosario",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "16:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
           "id": "sch-jf-del-rosario-4-1945",
           "locale_id": "loc-jf-del-rosario",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
           "start_time": "19:45",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-jf-del-rosario-6-0600",
+          "locale_id": "loc-jf-del-rosario",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
         },
@@ -516405,16 +516425,6 @@
           "day_of_week": 0,
           "day_name": "Sunday",
           "start_time": "10:00",
-          "language": "Tagalog",
-          "is_cws": false
-        },
-        {
-          "id": "sch-jf-del-rosario-0-1400",
-          "locale_id": "loc-jf-del-rosario",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "14:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -562651,17 +562661,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-22T11:32:29.113Z",
+  "last_updated": "2026-12-23T02:29:36.698Z",
   "last_sync": {
-    "finished_at": "2026-12-22T11:32:29.113Z",
+    "finished_at": "2026-12-23T02:29:36.698Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,803 locales: 12 changed.",
+    "message": "Checked 8,803 locales: 11 changed.",
     "locales_total": 8803,
-    "updated": 12,
+    "updated": 11,
     "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 2026195
+    "duration_ms": 1974340
   }
 }
