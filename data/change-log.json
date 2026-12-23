@@ -1,6 +1,241 @@
 {
- "updated_at": "2026-12-23T02:29:36.847Z",
+ "updated_at": "2026-12-23T11:41:56.490Z",
  "entries": [
+  {
+   "id": "chg-1798026116336-sibulan-dako-ng-balugo",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sibulan-dako-ng-balugo",
+   "slug": "sibulan-dako-ng-balugo",
+   "name": "Balugo GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-negros-oriental",
+   "district_name": "Negros Oriental",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Balagu Rd, Sibulan, Negros Oriental, 6201, Philippines",
+     "new": "Balugo Rd, Sibulan, Negros Oriental, 6201, Philippines"
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-boise-idaho",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-boise-idaho",
+   "slug": "boise-idaho",
+   "name": "Boise, Idaho",
+   "kind": "local_congregation",
+   "district_id": "dist-oregon",
+   "district_name": "Oregon",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 8:00 PM · English; Thu 8:00 PM · English; Sat 10:00 AM · English; Sat 12:30 PM · English · CWS; Sat 8:00 PM · English",
+     "new": "Wed 8:00 PM · English; Thu 8:00 PM · English; Sat 6:00 PM · English · CWS; Sat 8:00 PM · English; Sat 8:00 PM · English",
+     "removed": [
+      "Sat 10:00 AM · English",
+      "Sat 12:30 PM · English · CWS"
+     ],
+     "added": [
+      "Sat 6:00 PM · English · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-dungannon-northern-ireland",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-dungannon-northern-ireland",
+   "slug": "dungannon-northern-ireland",
+   "name": "Dungannon, Northern Ireland (Belfast)",
+   "kind": "local_congregation",
+   "district_id": "dist-ireland",
+   "district_name": "Ireland",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Dungannon, Northern Ireland ext (Belfast)",
+     "new": "Dungannon, Northern Ireland (Belfast)"
+    },
+    {
+     "field": "kind",
+     "old": "Extension",
+     "new": "Local congregation"
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-penrith-new-south-wales-australia",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-penrith-new-south-wales-australia",
+   "slug": "penrith-new-south-wales-australia",
+   "name": "Penrith",
+   "kind": "local_congregation",
+   "district_id": "dist-australia-east",
+   "district_name": "New South Wales, Australia",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Kingswood High School_, 131 Bringelly road, Kingswood, New South Wales, 2747, Australia",
+     "new": "27 Eskdale Street, Minchinbury, New South Wales, 2770, Australia"
+    },
+    {
+     "field": "location",
+     "old": "-33.77031, 150.71581",
+     "new": "-33.78669, 150.84289",
+     "moved_km": 11.89
+    },
+    {
+     "field": "schedule",
+     "old": "Tue 7:30 PM · English; Sat 9:00 AM · English; Sat 11:30 AM · English · CWS",
+     "new": "Tue 7:30 PM · English; Sat 1:00 PM · English; Sat 3:00 PM · English · CWS",
+     "removed": [
+      "Sat 9:00 AM · English",
+      "Sat 11:30 AM · English · CWS"
+     ],
+     "added": [
+      "Sat 1:00 PM · English",
+      "Sat 3:00 PM · English · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-rolleston-gws",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-rolleston-gws",
+   "slug": "rolleston-gws",
+   "name": "Rolleston GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-new-zealand-south",
+   "district_name": "New Zealand South",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 7:30 PM · English; Fri 7:30 PM · English",
+     "new": "Tue 7:30 PM · English; Fri 6:30 PM · English · CWS; Fri 8:00 PM · English",
+     "removed": [
+      "Fri 7:30 PM · English"
+     ],
+     "added": [
+      "Fri 6:30 PM · English · CWS",
+      "Fri 8:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-san-malou",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-san-malou",
+   "slug": "san-malou",
+   "name": "San Malou",
+   "kind": "local_congregation",
+   "district_id": "dist-macau",
+   "district_name": "Macau",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 9:30 AM · Tagalog; Wed 10:00 PM · Tagalog; Thu 10:00 PM · English; Sat 6:00 AM · Tagalog; Sat 10:00 AM · Tagalog; Sat 10:00 PM · English; Sun 9:00 AM · Tagalog; Sun 12:00 PM · Tagalog",
+     "new": "Wed 9:30 AM · Tagalog; Wed 10:00 PM · Tagalog; Thu 10:00 PM · English; Sat 6:00 AM · Tagalog; Sat 10:00 AM · Tagalog; Sat 10:00 PM · English; Sun 8:00 AM · Tagalog; Sun 11:00 AM · Tagalog",
+     "removed": [
+      "Sun 9:00 AM · Tagalog",
+      "Sun 12:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sun 8:00 AM · Tagalog",
+      "Sun 11:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-sta-cruz-dako-ng-ocaw",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sta-cruz-dako-ng-ocaw",
+   "slug": "sta-cruz-dako-ng-ocaw",
+   "name": "Sta Cruz - dako ng Ocaw",
+   "kind": "local_congregation",
+   "district_id": "dist-agusan-del-sur",
+   "district_name": "Agusan Del Sur",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 6:30 PM · Tagalog; Sat 2:00 PM · Tagalog",
+     "new": "Wed 6:30 PM · Tagalog; Sat 6:30 AM · Tagalog",
+     "removed": [
+      "Sat 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 6:30 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-sto-domingo",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sto-domingo",
+   "slug": "sto-domingo",
+   "name": "Sto. Domingo",
+   "kind": "local_congregation",
+   "district_id": "dist-ilocos-sur",
+   "district_name": "Ilocos Sur",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Ilocano; Thu 6:45 PM · Ilocano; Sun 6:00 AM · Ilocano; Sun 8:45 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:45 AM · Ilocano; Thu 6:45 PM · Ilocano; Sun 6:00 AM · Ilocano; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [
+      "Sun 8:45 AM · Tagalog · CWS"
+     ],
+     "added": [
+      "Sun 8:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798026116336-thunder-bayontario-gws",
+   "at": "2026-12-23T11:41:56.336Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-thunder-bayontario-gws",
+   "slug": "thunder-bayontario-gws",
+   "name": "Thunder Bay, Ontario GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-eastern-canada",
+   "district_name": "Greater Toronto",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 8:00 PM · English; Sat 7:00 PM · English",
+     "new": "Thu 8:00 PM · English; Sat 6:00 PM · English",
+     "removed": [
+      "Sat 7:00 PM · English"
+     ],
+     "added": [
+      "Sat 6:00 PM · English"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1797992976698-sibulan-dako-ng-balugo",
    "at": "2026-12-23T02:29:36.698Z",

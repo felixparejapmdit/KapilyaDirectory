@@ -13120,7 +13120,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-thunder-bayontario-gws-4-2000",
@@ -13133,12 +13133,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-thunder-bayontario-gws-6-1900",
+          "id": "sch-thunder-bayontario-gws-6-1800",
           "locale_id": "loc-thunder-bayontario-gws",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "19:00",
+          "start_time": "18:00",
           "language": "English",
           "is_cws": false
         }
@@ -23542,7 +23542,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-boise-idaho-3-2000",
@@ -23565,27 +23565,27 @@
           "is_cws": false
         },
         {
-          "id": "sch-boise-idaho-6-1000",
-          "locale_id": "loc-boise-idaho",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "10:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-boise-idaho-6-1230",
+          "id": "sch-boise-idaho-6-1800",
           "locale_id": "loc-boise-idaho",
           "service_type": "CWS",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "12:30",
+          "start_time": "18:00",
           "language": "English",
           "is_cws": true
         },
         {
           "id": "sch-boise-idaho-6-2000",
+          "locale_id": "loc-boise-idaho",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "20:00",
+          "language": "English",
+          "is_cws": false
+        },
+        {
+          "id": "sch-boise-idaho-6-2000-2",
           "locale_id": "loc-boise-idaho",
           "service_type": "Worship",
           "day_of_week": 6,
@@ -35629,7 +35629,7 @@
         "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-san-malou-3-0930",
@@ -35692,22 +35692,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-san-malou-0-0900",
+          "id": "sch-san-malou-0-0800",
           "locale_id": "loc-san-malou",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "09:00",
+          "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-san-malou-0-1200",
+          "id": "sch-san-malou-0-1100",
           "locale_id": "loc-san-malou",
           "service_type": "Worship",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "12:00",
+          "start_time": "11:00",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -51232,16 +51232,16 @@
       "district_id": "dist-ireland",
       "district_name": "Ireland",
       "district_slug": "ireland",
-      "name": "Dungannon, Northern Ireland ext (Belfast)",
+      "name": "Dungannon, Northern Ireland (Belfast)",
       "slug": "dungannon-northern-ireland",
-      "kind": "extension",
+      "kind": "local_congregation",
       "address": "Unit 2, 8 Beechvalley Way, Dungannon, BT70 7BS, Northern Ireland, Ireland",
       "latitude": 54.502070666682464,
       "longitude": -6.779042013172102,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-dungannon-northern-ireland-5-2130",
@@ -61150,13 +61150,13 @@
       "name": "Penrith",
       "slug": "penrith-new-south-wales-australia",
       "kind": "local_congregation",
-      "address": "Kingswood High School_, 131 Bringelly road, Kingswood, New South Wales, 2747, Australia",
-      "latitude": -33.77031233,
-      "longitude": 150.71581328,
+      "address": "27 Eskdale Street, Minchinbury, New South Wales, 2770, Australia",
+      "latitude": -33.78669189002935,
+      "longitude": 150.84289196672424,
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-penrith-new-south-wales-australia-2-1930",
@@ -61169,22 +61169,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-penrith-new-south-wales-australia-6-0900",
+          "id": "sch-penrith-new-south-wales-australia-6-1300",
           "locale_id": "loc-penrith-new-south-wales-australia",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "09:00",
+          "start_time": "13:00",
           "language": "English",
           "is_cws": false
         },
         {
-          "id": "sch-penrith-new-south-wales-australia-6-1130",
+          "id": "sch-penrith-new-south-wales-australia-6-1500",
           "locale_id": "loc-penrith-new-south-wales-australia",
           "service_type": "CWS",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "11:30",
+          "start_time": "15:00",
           "language": "English",
           "is_cws": true
         }
@@ -64034,7 +64034,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-rolleston-gws-2-1930",
@@ -64047,12 +64047,22 @@
           "is_cws": false
         },
         {
-          "id": "sch-rolleston-gws-5-1930",
+          "id": "sch-rolleston-gws-5-1830",
+          "locale_id": "loc-rolleston-gws",
+          "service_type": "CWS",
+          "day_of_week": 5,
+          "day_name": "Friday",
+          "start_time": "18:30",
+          "language": "English",
+          "is_cws": true
+        },
+        {
+          "id": "sch-rolleston-gws-5-2000",
           "locale_id": "loc-rolleston-gws",
           "service_type": "Worship",
           "day_of_week": 5,
           "day_name": "Friday",
-          "start_time": "19:30",
+          "start_time": "20:00",
           "language": "English",
           "is_cws": false
         }
@@ -296984,14 +296994,14 @@
       "name": "Balugo GWS",
       "slug": "sibulan-dako-ng-balugo",
       "kind": "group_worship_service",
-      "address": "Balagu Rd, Sibulan, Negros Oriental, 6201, Philippines",
+      "address": "Balugo Rd, Sibulan, Negros Oriental, 6201, Philippines",
       "latitude": 9.352381655026004,
       "longitude": 123.23455732223184,
       "languages": [
         "Tagalog",
         "Visayan"
       ],
-      "source_updated_at": "2026-12-23T02:29:36.625Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-sibulan-dako-ng-balugo-3-1830",
@@ -340699,7 +340709,7 @@
         "Ilocano",
         "Tagalog"
       ],
-      "source_updated_at": "2026-10-14T15:32:09.845Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "schedule": [
         {
           "id": "sch-sto-domingo-4-0545",
@@ -340732,12 +340742,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-sto-domingo-0-0845",
+          "id": "sch-sto-domingo-0-0800",
           "locale_id": "loc-sto-domingo",
           "service_type": "CWS",
           "day_of_week": 0,
           "day_name": "Sunday",
-          "start_time": "08:45",
+          "start_time": "08:00",
           "language": "Tagalog",
           "is_cws": true
         },
@@ -562542,7 +562552,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-20T10:37:24.970Z",
+      "source_updated_at": "2026-12-23T11:41:56.249Z",
       "phone": null,
       "email": null,
       "schedule": [
@@ -562557,12 +562567,12 @@
           "is_cws": false
         },
         {
-          "id": "sch-sta-cruz-dako-ng-ocaw-6-1400",
+          "id": "sch-sta-cruz-dako-ng-ocaw-6-0630",
           "locale_id": "loc-sta-cruz-dako-ng-ocaw",
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
-          "start_time": "14:00",
+          "start_time": "06:30",
           "language": "Tagalog",
           "is_cws": false
         }
@@ -562661,17 +562671,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-23T02:29:36.698Z",
+  "last_updated": "2026-12-23T11:41:56.336Z",
   "last_sync": {
-    "finished_at": "2026-12-23T02:29:36.698Z",
+    "finished_at": "2026-12-23T11:41:56.336Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,803 locales: 11 changed.",
+    "message": "Checked 8,803 locales: 9 changed.",
     "locales_total": 8803,
-    "updated": 11,
+    "updated": 9,
     "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1974340
+    "duration_ms": 1988086
   }
 }
