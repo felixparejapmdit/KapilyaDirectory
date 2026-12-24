@@ -1,6 +1,64 @@
 {
- "updated_at": "2026-12-24T02:46:00.094Z",
+ "updated_at": "2026-12-24T11:43:54.255Z",
  "entries": [
+  {
+   "id": "chg-1798112634122-calgary-center-alberta",
+   "at": "2026-12-24T11:43:54.122Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-calgary-center-alberta",
+   "slug": "calgary-center-alberta",
+   "name": "Downtown",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-v",
+   "district_name": "Calgary",
+   "changes": [
+    {
+     "field": "email",
+     "old": "jhunabat_1963@yahoo.com",
+     "new": null
+    }
+   ]
+  },
+  {
+   "id": "chg-1798112634122-welolington-gws",
+   "at": "2026-12-24T11:43:54.122Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-welolington-gws",
+   "slug": "welolington-gws",
+   "name": "Wellington GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-trece-martires-city-cavite",
+   "district_name": "Trece Martires City, Cavite",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Blk. 5 Lot 18 6th Street, Wellington Residence, Tanza, Cavite, 4108, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "14.34335, 120.82676"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 5:30 AM · Tagalog; Wed 7:30 PM · Tagalog; Thu 7:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 8:30 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 5:30 AM · Tagalog",
+      "Wed 7:30 PM · Tagalog",
+      "Thu 7:00 PM · Tagalog",
+      "Sat 6:00 AM · Tagalog",
+      "Sat 6:00 PM · Tagalog",
+      "Sun 8:30 AM · Tagalog · CWS",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1798080359739-denison-gws",
    "at": "2026-12-24T02:45:59.739Z",

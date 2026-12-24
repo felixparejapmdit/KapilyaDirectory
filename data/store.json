@@ -4664,7 +4664,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-24T11:43:54.043Z",
       "schedule": [
         {
           "id": "sch-calgary-center-alberta-4-0530",
@@ -4718,7 +4718,7 @@
         }
       ],
       "phone": "403-401-6735",
-      "email": "jhunabat_1963@yahoo.com"
+      "email": null
     },
     {
       "id": "loc-drumhelleralberta",
@@ -562547,6 +562547,94 @@
           "is_cws": false
         }
       ]
+    },
+    {
+      "id": "loc-welolington-gws",
+      "district_id": "dist-trece-martires-city-cavite",
+      "name": "Wellington GWS",
+      "slug": "welolington-gws",
+      "kind": "group_worship_service",
+      "address": "Blk. 5 Lot 18 6th Street, Wellington Residence, Tanza, Cavite, 4108, Philippines",
+      "latitude": 14.34334899798953,
+      "longitude": 120.82676344313685,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-24T11:43:54.043Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-welolington-gws-3-0530",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "05:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-welolington-gws-3-1930",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "19:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-welolington-gws-4-1900",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "19:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-welolington-gws-6-0600",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-welolington-gws-6-1800",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-welolington-gws-0-0830",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "08:30",
+          "language": "Tagalog",
+          "is_cws": true
+        },
+        {
+          "id": "sch-welolington-gws-0-1000",
+          "locale_id": "loc-welolington-gws",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -562641,17 +562729,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-24T02:45:59.739Z",
+  "last_updated": "2026-12-24T11:43:54.122Z",
   "last_sync": {
-    "finished_at": "2026-12-24T02:45:59.739Z",
+    "finished_at": "2026-12-24T11:43:54.122Z",
     "trigger": "cli",
-    "status": "partial",
-    "message": "Checked 8,802 locales: 1 changed; 1 pages kept their previous data.",
-    "locales_total": 8802,
-    "updated": 0,
-    "added": 0,
-    "removed": 1,
-    "fetch_failures": 1,
-    "duration_ms": 1985561
+    "status": "success",
+    "message": "Checked 8,803 locales: 2 changed.",
+    "locales_total": 8803,
+    "updated": 1,
+    "added": 1,
+    "removed": 0,
+    "fetch_failures": 0,
+    "duration_ms": 2046393
   }
 }
