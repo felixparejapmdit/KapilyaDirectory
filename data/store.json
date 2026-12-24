@@ -242591,7 +242591,7 @@
       "languages": [
         "Tagalog"
       ],
-      "source_updated_at": "2026-12-22T11:32:29.044Z",
+      "source_updated_at": "2026-12-24T21:50:20.096Z",
       "schedule": [
         {
           "id": "sch-sto-tomas-6-4-0530",
@@ -242622,6 +242622,16 @@
           "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-sto-tomas-6-0-0800",
+          "locale_id": "loc-sto-tomas-6",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "08:00",
+          "language": "Tagalog",
+          "is_cws": true
         },
         {
           "id": "sch-sto-tomas-6-0-1000",
@@ -370268,7 +370278,7 @@
         "Tagalog",
         "Tagalog Sign"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-24T21:50:20.096Z",
       "schedule": [
         {
           "id": "sch-north-diversion-4-0545",
@@ -370330,6 +370340,16 @@
           "start_time": "10:00",
           "language": "Tagalog",
           "is_cws": false
+        },
+        {
+          "id": "sch-north-diversion-0-1200",
+          "locale_id": "loc-north-diversion",
+          "service_type": "CWS",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "12:00",
+          "language": "Tagalog",
+          "is_cws": true
         }
       ],
       "phone": null,
@@ -381973,7 +381993,7 @@
       "name": "De Castro",
       "slug": "de-castro",
       "kind": "local_congregation",
-      "address": "c/o Lokal ng Ugong, Km. 16 De Castro Subd. Ortigas Ave. Ext., Sta. Lucia, Pasig City, 1608, Philippines",
+      "address": "Km. 16 De Castro Subd. Ortigas Ave. Ext, Sta. Lucia, Pasig City, 1608, Philippines",
       "latitude": 14.589166666666667,
       "longitude": 121.09777777777778,
       "languages": [
@@ -381981,48 +382001,47 @@
         "Tagalog Sign",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-24T21:50:20.096Z",
       "schedule": [
         {
-          "id": "sch-de-castro-2-1930",
+          "id": "sch-de-castro-3-2000",
           "locale_id": "loc-de-castro",
           "service_type": "Worship",
-          "day_of_week": 2,
-          "day_name": "Tuesday",
-          "start_time": "19:30",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "20:00",
           "language": "Tagalog",
           "language2": "Tagalog Sign",
           "is_cws": false
         },
         {
-          "id": "sch-de-castro-3-0545",
+          "id": "sch-de-castro-4-0545",
           "locale_id": "loc-de-castro",
           "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
+          "day_of_week": 4,
+          "day_name": "Thursday",
           "start_time": "05:45",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-de-castro-4-1400",
+          "id": "sch-de-castro-4-1600",
           "locale_id": "loc-de-castro",
           "service_type": "Worship",
           "day_of_week": 4,
           "day_name": "Thursday",
-          "start_time": "14:00",
+          "start_time": "16:00",
           "language": "Tagalog",
           "is_cws": false
         },
         {
-          "id": "sch-de-castro-5-1930",
+          "id": "sch-de-castro-4-2000",
           "locale_id": "loc-de-castro",
           "service_type": "Worship",
-          "day_of_week": 5,
-          "day_name": "Friday",
-          "start_time": "19:30",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "20:00",
           "language": "Tagalog",
-          "language2": "Tagalog Sign",
           "is_cws": false
         },
         {
@@ -382031,6 +382050,26 @@
           "service_type": "Worship",
           "day_of_week": 6,
           "day_name": "Saturday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-de-castro-6-1800",
+          "locale_id": "loc-de-castro",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "18:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-de-castro-0-0600",
+          "locale_id": "loc-de-castro",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
           "start_time": "06:00",
           "language": "Tagalog",
           "is_cws": false
@@ -382046,6 +382085,16 @@
           "is_cws": true
         },
         {
+          "id": "sch-de-castro-0-1000",
+          "locale_id": "loc-de-castro",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
           "id": "sch-de-castro-0-1145",
           "locale_id": "loc-de-castro",
           "service_type": "CWS",
@@ -382054,16 +382103,6 @@
           "start_time": "11:45",
           "language": "English",
           "is_cws": true
-        },
-        {
-          "id": "sch-de-castro-0-1400",
-          "locale_id": "loc-de-castro",
-          "service_type": "Worship",
-          "day_of_week": 0,
-          "day_name": "Sunday",
-          "start_time": "14:00",
-          "language": "Tagalog",
-          "is_cws": false
         }
       ],
       "phone": "02-7358-6203",
@@ -562635,6 +562674,102 @@
           "is_cws": false
         }
       ]
+    },
+    {
+      "id": "loc-carissa-4a",
+      "district_id": "dist-bulacan-east",
+      "name": "Carissa-4A",
+      "slug": "carissa-4a",
+      "kind": "local_congregation",
+      "address": "Carissa 4a, Kaypian, City of San Jose Del Monte, Bulacan, 3023, Philippines",
+      "latitude": 14.826426776265789,
+      "longitude": 121.05938360593679,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-24T21:50:20.096Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-carissa-4a-4-0545",
+          "locale_id": "loc-carissa-4a",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "05:45",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-carissa-4a-4-1930",
+          "locale_id": "loc-carissa-4a",
+          "service_type": "Worship",
+          "day_of_week": 4,
+          "day_name": "Thursday",
+          "start_time": "19:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-carissa-4a-0-0600",
+          "locale_id": "loc-carissa-4a",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-carissa-4a-0-1000",
+          "locale_id": "loc-carissa-4a",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "10:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
+    },
+    {
+      "id": "loc-simbo-gws",
+      "district_id": "dist-sarangani",
+      "name": "Simbo GWS",
+      "slug": "simbo-gws",
+      "kind": "group_worship_service",
+      "address": "Prk 1, National Rd., Tupi, South Cotabato, Philippines",
+      "latitude": 6.331695866578201,
+      "longitude": 124.95174960331867,
+      "languages": [
+        "Tagalog"
+      ],
+      "source_updated_at": "2026-12-24T21:50:20.096Z",
+      "phone": null,
+      "email": null,
+      "schedule": [
+        {
+          "id": "sch-simbo-gws-3-0630",
+          "locale_id": "loc-simbo-gws",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "06:30",
+          "language": "Tagalog",
+          "is_cws": false
+        },
+        {
+          "id": "sch-simbo-gws-0-0800",
+          "locale_id": "loc-simbo-gws",
+          "service_type": "Worship",
+          "day_of_week": 0,
+          "day_name": "Sunday",
+          "start_time": "08:00",
+          "language": "Tagalog",
+          "is_cws": false
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -562729,17 +562864,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-24T11:43:54.122Z",
+  "last_updated": "2026-12-24T21:50:20.166Z",
   "last_sync": {
-    "finished_at": "2026-12-24T11:43:54.122Z",
+    "finished_at": "2026-12-24T21:50:20.166Z",
     "trigger": "cli",
     "status": "success",
-    "message": "Checked 8,803 locales: 2 changed.",
-    "locales_total": 8803,
-    "updated": 1,
-    "added": 1,
+    "message": "Checked 8,805 locales: 5 changed.",
+    "locales_total": 8805,
+    "updated": 3,
+    "added": 2,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 2046393
+    "duration_ms": 3012952
   }
 }

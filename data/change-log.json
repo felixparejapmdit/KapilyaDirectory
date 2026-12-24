@@ -1,6 +1,162 @@
 {
- "updated_at": "2026-12-24T11:43:54.255Z",
+ "updated_at": "2026-12-24T21:50:20.471Z",
  "entries": [
+  {
+   "id": "chg-1798149020166-carissa-4a",
+   "at": "2026-12-24T21:50:20.166Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-carissa-4a",
+   "slug": "carissa-4a",
+   "name": "Carissa-4A",
+   "kind": "local_congregation",
+   "district_id": "dist-bulacan-east",
+   "district_name": "Bulacan East",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Carissa 4a, Kaypian, City of San Jose Del Monte, Bulacan, 3023, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "14.82643, 121.05938"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Thu 5:45 AM · Tagalog; Thu 7:30 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Thu 5:45 AM · Tagalog",
+      "Thu 7:30 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798149020166-de-castro",
+   "at": "2026-12-24T21:50:20.166Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-de-castro",
+   "slug": "de-castro",
+   "name": "De Castro",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-east",
+   "district_name": "Metro Manila East",
+   "changes": [
+    {
+     "field": "address",
+     "old": "c/o Lokal ng Ugong, Km. 16 De Castro Subd. Ortigas Ave. Ext., Sta. Lucia, Pasig City, 1608, Philippines",
+     "new": "Km. 16 De Castro Subd. Ortigas Ave. Ext, Sta. Lucia, Pasig City, 1608, Philippines"
+    },
+    {
+     "field": "schedule",
+     "old": "Tue 7:30 PM · Tagalog / Tagalog Sign; Wed 5:45 AM · Tagalog; Thu 2:00 PM · Tagalog; Fri 7:30 PM · Tagalog / Tagalog Sign; Sat 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 11:45 AM · English · CWS; Sun 2:00 PM · Tagalog",
+     "new": "Wed 8:00 PM · Tagalog / Tagalog Sign; Thu 5:45 AM · Tagalog; Thu 4:00 PM · Tagalog; Thu 8:00 PM · Tagalog; Sat 6:00 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog; Sun 11:45 AM · English · CWS",
+     "removed": [
+      "Tue 7:30 PM · Tagalog / Tagalog Sign",
+      "Wed 5:45 AM · Tagalog",
+      "Thu 2:00 PM · Tagalog",
+      "Fri 7:30 PM · Tagalog / Tagalog Sign",
+      "Sun 2:00 PM · Tagalog"
+     ],
+     "added": [
+      "Wed 8:00 PM · Tagalog / Tagalog Sign",
+      "Thu 5:45 AM · Tagalog",
+      "Thu 4:00 PM · Tagalog",
+      "Thu 8:00 PM · Tagalog",
+      "Sat 6:00 PM · Tagalog",
+      "Sun 6:00 AM · Tagalog",
+      "Sun 10:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798149020166-north-diversion",
+   "at": "2026-12-24T21:50:20.166Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-north-diversion",
+   "slug": "north-diversion",
+   "name": "North Diversion",
+   "kind": "local_congregation",
+   "district_id": "dist-metro-manila-north",
+   "district_name": "Camanava",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Tagalog; Thu 4:00 PM · Tagalog / Tagalog Sign; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:45 AM · Tagalog; Thu 4:00 PM · Tagalog / Tagalog Sign; Thu 7:45 PM · Tagalog; Sat 6:00 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog; Sun 12:00 PM · Tagalog · CWS",
+     "removed": [],
+     "added": [
+      "Sun 12:00 PM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798149020166-simbo-gws",
+   "at": "2026-12-24T21:50:20.166Z",
+   "source": "cli",
+   "action": "added",
+   "locale_id": "loc-simbo-gws",
+   "slug": "simbo-gws",
+   "name": "Simbo GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-sarangani",
+   "district_name": "Sarangani",
+   "changes": [
+    {
+     "field": "address",
+     "old": null,
+     "new": "Prk 1, National Rd., Tupi, South Cotabato, Philippines"
+    },
+    {
+     "field": "location",
+     "old": null,
+     "new": "6.33170, 124.95175"
+    },
+    {
+     "field": "schedule",
+     "old": null,
+     "new": "Wed 6:30 AM · Tagalog; Sun 8:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Wed 6:30 AM · Tagalog",
+      "Sun 8:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798149020166-sto-tomas-6",
+   "at": "2026-12-24T21:50:20.166Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sto-tomas-6",
+   "slug": "sto-tomas-6",
+   "name": "Sto Tomas",
+   "kind": "local_congregation",
+   "district_id": "dist-nueva-ecija-north",
+   "district_name": "San Jose City, Nueva Ecija",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · Tagalog; Thu 6:30 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Tagalog",
+     "new": "Thu 5:30 AM · Tagalog; Thu 6:30 PM · Tagalog; Sun 6:00 AM · Tagalog; Sun 8:00 AM · Tagalog · CWS; Sun 10:00 AM · Tagalog",
+     "removed": [],
+     "added": [
+      "Sun 8:00 AM · Tagalog · CWS"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1798112634122-calgary-center-alberta",
    "at": "2026-12-24T11:43:54.122Z",
