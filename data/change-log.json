@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-23T11:41:56.490Z",
+ "updated_at": "2026-12-24T02:46:00.094Z",
  "entries": [
+  {
+   "id": "chg-1798080359739-denison-gws",
+   "at": "2026-12-24T02:45:59.739Z",
+   "source": "cli",
+   "action": "removed",
+   "locale_id": "loc-denison-gws",
+   "slug": "denison-gws",
+   "name": "Denison GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-australia-west",
+   "district_name": "Victoria, Australia",
+   "changes": [
+    {
+     "field": "address",
+     "old": "685 Swamp rd., Denison, Victoria, 3858, Australia",
+     "new": null
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 8:00 PM · English",
+     "new": null,
+     "removed": [
+      "Wed 8:00 PM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1798026116336-sibulan-dako-ng-balugo",
    "at": "2026-12-23T11:41:56.336Z",
