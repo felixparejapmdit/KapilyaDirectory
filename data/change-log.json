@@ -1,6 +1,29 @@
 {
- "updated_at": "2026-12-25T02:42:02.160Z",
+ "updated_at": "2026-12-25T11:51:01.377Z",
  "entries": [
+  {
+   "id": "chg-1798199461253-kabokweni-south-africa",
+   "at": "2026-12-25T11:51:01.253Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-kabokweni-south-africa",
+   "slug": "kabokweni-south-africa",
+   "name": "Kabokweni, South Africa EXT (Johannesburg)",
+   "kind": "extension",
+   "district_id": "dist-africa",
+   "district_name": "Southern Africa",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Sat 4:00 PM · English",
+     "new": "Wed 4:00 PM · English; Sat 4:00 PM · English",
+     "removed": [],
+     "added": [
+      "Wed 4:00 PM · English"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1798166521866-bagong-sikat-gws-1",
    "at": "2026-12-25T02:42:01.866Z",

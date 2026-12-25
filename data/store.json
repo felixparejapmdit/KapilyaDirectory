@@ -72917,8 +72917,18 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-25T11:51:01.194Z",
       "schedule": [
+        {
+          "id": "sch-kabokweni-south-africa-3-1600",
+          "locale_id": "loc-kabokweni-south-africa",
+          "service_type": "Worship",
+          "day_of_week": 3,
+          "day_name": "Wednesday",
+          "start_time": "16:00",
+          "language": "English",
+          "is_cws": false
+        },
         {
           "id": "sch-kabokweni-south-africa-6-1600",
           "locale_id": "loc-kabokweni-south-africa",
@@ -562912,17 +562922,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-25T02:42:01.866Z",
+  "last_updated": "2026-12-25T11:51:01.253Z",
   "last_sync": {
-    "finished_at": "2026-12-25T02:42:01.866Z",
+    "finished_at": "2026-12-25T11:51:01.253Z",
     "trigger": "cli",
     "status": "success",
     "message": "Checked 8,806 locales: 1 changed.",
     "locales_total": 8806,
-    "updated": 0,
-    "added": 1,
+    "updated": 1,
+    "added": 0,
     "removed": 0,
     "fetch_failures": 0,
-    "duration_ms": 1989885
+    "duration_ms": 1947243
   }
 }
