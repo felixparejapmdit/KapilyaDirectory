@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-25T11:51:01.377Z",
+ "updated_at": "2026-12-26T02:38:02.855Z",
  "entries": [
+  {
+   "id": "chg-1798252682424-laguile-gws",
+   "at": "2026-12-26T02:38:02.424Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-laguile-gws",
+   "slug": "laguile-gws",
+   "name": "Laguile GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-batangas",
+   "district_name": "Batangas",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:00 PM · Tagalog; Sun 6:00 PM · Tagalog",
+     "new": "Wed 7:00 PM · Tagalog; Sat 6:00 PM · Tagalog",
+     "removed": [
+      "Sun 6:00 PM · Tagalog"
+     ],
+     "added": [
+      "Sat 6:00 PM · Tagalog"
+     ]
+    }
+   ]
+  },
   {
    "id": "chg-1798199461253-kabokweni-south-africa",
    "at": "2026-12-25T11:51:01.253Z",
