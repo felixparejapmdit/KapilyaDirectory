@@ -1,6 +1,336 @@
 {
- "updated_at": "2026-12-26T02:38:02.855Z",
+ "updated_at": "2026-12-28T13:42:23.895Z",
  "entries": [
+  {
+   "id": "chg-1798465343433-mississauga-east",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-mississauga-east",
+   "slug": "mississauga-east",
+   "name": "Applewood",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-iv",
+   "district_name": "Southern Ontario",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Venue: Unit 201- 3040 Palstan Road, Mississauga, Ontario, L4Y 2Z6, Canada",
+     "new": "2386 Haines Road, Mississauga, Ontario, L4Y 1Y6, Canada"
+    },
+    {
+     "field": "location",
+     "old": "43.60493, -79.59114",
+     "new": "43.59314, -79.59054",
+     "moved_km": 1.31
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-benny",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-benny",
+   "slug": "benny",
+   "name": "Benicia",
+   "kind": "local_congregation",
+   "district_id": "dist-northeast-california",
+   "district_name": "Northeast California",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:30 PM · English; Fri 7:30 PM · English; Sun 8:30 AM · English · CWS",
+     "new": "Wed 7:30 PM · English; Fri 7:30 PM · English; Sun 10:00 AM · English · CWS",
+     "removed": [
+      "Sun 8:30 AM · English · CWS"
+     ],
+     "added": [
+      "Sun 10:00 AM · English · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-mississauga-south",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-mississauga-south",
+   "slug": "mississauga-south",
+   "name": "Cooksville",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-iv",
+   "district_name": "Southern Ontario",
+   "changes": [
+    {
+     "field": "address",
+     "old": "5650 Tomken Rd, Mississauga, Ontario, Canada",
+     "new": "2386 Haines Rd, Mississauga, Ontario, L4Y 1Y6, Canada"
+    },
+    {
+     "field": "location",
+     "old": "43.63830, -79.64907",
+     "new": "43.59312, -79.59051",
+     "moved_km": 6.89
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-ellerslie-alberta",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-ellerslie-alberta",
+   "slug": "ellerslie-alberta",
+   "name": "Ellerslie",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-vi",
+   "district_name": "Edmonton",
+   "changes": [
+    {
+     "field": "address",
+     "old": "Mountain of Victory International hall_, 6005 Gateway Boulevard, Edmonton, Alberta, T6H 2H3, Canada",
+     "new": "@ Eastwood Chapel, 11905 82nd st. NW, Edmonton, Alberta, T5B 2W4, Canada"
+    },
+    {
+     "field": "location",
+     "old": "53.46489, -113.49046",
+     "new": "53.57217, -113.46687",
+     "moved_km": 12.03
+    },
+    {
+     "field": "schedule",
+     "old": "Wed 5:30 AM · English; Wed 8:00 PM · English; Sat 7:00 AM · English; Sat 9:00 AM · English · CWS; Sat 11:00 AM · English",
+     "new": "Tue 8:00 PM · English; Wed 8:00 PM · English; Sat 7:00 AM · English; Sat 11:00 AM · English; Sat 1:00 PM · English · CWS",
+     "removed": [
+      "Wed 5:30 AM · English",
+      "Sat 9:00 AM · English · CWS"
+     ],
+     "added": [
+      "Tue 8:00 PM · English",
+      "Sat 1:00 PM · English · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-guatemala-city-guatemala",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-guatemala-city-guatemala",
+   "slug": "guatemala-city-guatemala",
+   "name": "Guatemala City, Guatemala",
+   "kind": "local_congregation",
+   "district_id": "dist-latin-america",
+   "district_name": "Central America",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 4:15 PM · Spanish; Wed 7:30 PM · Spanish; Sat 5:00 PM · Spanish · CWS; Sun 8:00 AM · Tagalog; Sun 10:30 AM · Spanish",
+     "new": "Wed 4:15 PM · Spanish; Wed 7:30 PM · Spanish; Sun 9:00 AM · Spanish; Sun 11:00 AM · Spanish · CWS",
+     "removed": [
+      "Sat 5:00 PM · Spanish · CWS",
+      "Sun 8:00 AM · Tagalog",
+      "Sun 10:30 AM · Spanish"
+     ],
+     "added": [
+      "Sun 9:00 AM · Spanish",
+      "Sun 11:00 AM · Spanish · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-ibiza-spain",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-ibiza-spain",
+   "slug": "ibiza-spain",
+   "name": "Ibiza",
+   "kind": "local_congregation",
+   "district_id": "dist-spain",
+   "district_name": "Spain",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:45 AM · Tagalog; Thu 8:00 PM · Spanish; Sun 6:00 AM · Tagalog; Sun 9:00 AM · Spanish; Sun 1:00 PM · Spanish · CWS",
+     "new": "Thu 5:45 AM · Tagalog; Thu 8:00 PM · Spanish; Sun 6:00 AM · Tagalog; Sun 10:00 AM · Spanish; Sun 1:00 PM · Spanish · CWS",
+     "removed": [
+      "Sun 9:00 AM · Spanish"
+     ],
+     "added": [
+      "Sun 10:00 AM · Spanish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-nakitaka-village-eastern-uganda",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-nakitaka-village-eastern-uganda",
+   "slug": "nakitaka-village-eastern-uganda",
+   "name": "Nakitaka Village,Uganda EXT (Namutenga)",
+   "kind": "extension",
+   "district_id": "dist-northern-africa",
+   "district_name": "Northern Africa",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 3:00 PM · English; Fri 9:00 AM · English; Sat 1:00 PM · English",
+     "new": "Thu 3:00 PM · English; Sat 3:00 PM · English; Sun 3:00 PM · English",
+     "removed": [
+      "Fri 9:00 AM · English",
+      "Sat 1:00 PM · English"
+     ],
+     "added": [
+      "Sat 3:00 PM · English",
+      "Sun 3:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-san-francisco-7",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-san-francisco-7",
+   "slug": "san-francisco-7",
+   "name": "San Francisco",
+   "kind": "local_congregation",
+   "district_id": "dist-northwest-california",
+   "district_name": "Bay Area California",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 5:30 AM · Tagalog; Thu 7:30 PM · English; Sat 6:00 PM · Tagalog; Sun 9:00 AM · English; Sun 11:30 AM · English · CWS",
+     "new": "Wed 7:30 PM · English; Thu 5:30 AM · Tagalog; Sat 6:00 PM · Tagalog; Sun 9:00 AM · English; Sun 11:30 AM · English · CWS",
+     "removed": [
+      "Thu 7:30 PM · English"
+     ],
+     "added": [
+      "Wed 7:30 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-sault-ste-marie-ontario-gws",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sault-ste-marie-ontario-gws",
+   "slug": "sault-ste-marie-ontario-gws",
+   "name": "Sault Ste Marie, Ontario",
+   "kind": "local_congregation",
+   "district_id": "dist-eastern-canada",
+   "district_name": "Greater Toronto",
+   "changes": [
+    {
+     "field": "address",
+     "old": "320 Queen St. E, Sault Ste Marie, Ontario, P6B 4C4, Canada",
+     "new": "320 Queen St. E, Sault Ste Marie, Ontario, P6A 1Z1, Canada"
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-sherwood-park-alberta",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-sherwood-park-alberta",
+   "slug": "sherwood-park-alberta",
+   "name": "Sherwood Park",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-vi",
+   "district_name": "Edmonton",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:30 PM · English; Sat 8:00 AM · English; Sat 10:00 AM · English · CWS",
+     "new": "Wed 7:30 PM · English; Sat 8:00 AM · English; Sat 9:30 AM · English · CWS",
+     "removed": [
+      "Sat 10:00 AM · English · CWS"
+     ],
+     "added": [
+      "Sat 9:30 AM · English · CWS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-vaudreuil-gws",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-vaudreuil-gws",
+   "slug": "vaudreuil-gws",
+   "name": "Vaudreuil, Quebec",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-vii",
+   "district_name": "Quebec and Atlantic Canada",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Thu 6:00 AM · English; Thu 8:00 PM · English; Sat 9:00 AM · English; Sat 12:00 PM · English · CWS; Sun 9:00 AM · English",
+     "new": "Thu 6:00 AM · English; Thu 8:00 PM · English; Sat 9:00 AM · English; Sat 12:00 PM · English · CWS; Sat 7:00 PM · English",
+     "removed": [
+      "Sun 9:00 AM · English"
+     ],
+     "added": [
+      "Sat 7:00 PM · English"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-villanueva-honduras-gws",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-villanueva-honduras-gws",
+   "slug": "villanueva-honduras-gws",
+   "name": "Villanueva, Honduras GWS",
+   "kind": "group_worship_service",
+   "district_id": "dist-latin-america",
+   "district_name": "Central America",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Wed 7:30 PM · Spanish; Sat 7:00 PM · Spanish",
+     "new": null,
+     "removed": [
+      "Wed 7:30 PM · Spanish",
+      "Sat 7:00 PM · Spanish"
+     ],
+     "added": []
+    }
+   ]
+  },
+  {
+   "id": "chg-1798465343433-west-las-vegas",
+   "at": "2026-12-28T13:42:23.433Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-west-las-vegas",
+   "slug": "west-las-vegas",
+   "name": "West Las Vegas",
+   "kind": "local_congregation",
+   "district_id": "dist-mountain-states",
+   "district_name": "Mountain States",
+   "changes": [
+    {
+     "field": "phone",
+     "old": "702-665-2826",
+     "new": "+1 702 301 3810"
+    }
+   ]
+  },
   {
    "id": "chg-1798252682424-laguile-gws",
    "at": "2026-12-26T02:38:02.424Z",
