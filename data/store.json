@@ -2326,46 +2326,6 @@
       "email": null
     },
     {
-      "id": "loc-wasilla-alaska-gws",
-      "district_id": "dist-alaska",
-      "district_name": "Alaska",
-      "district_slug": "alaska",
-      "name": "Wasilla GWS",
-      "slug": "wasilla-alaska-gws",
-      "kind": "group_worship_service",
-      "address": "721, E Parks Highway, Wasilla, Alaska, 99654, USA",
-      "latitude": 61.582,
-      "longitude": -149.4689,
-      "languages": [
-        "English"
-      ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
-      "schedule": [
-        {
-          "id": "sch-wasilla-alaska-gws-4-1930",
-          "locale_id": "loc-wasilla-alaska-gws",
-          "service_type": "Worship",
-          "day_of_week": 4,
-          "day_name": "Thursday",
-          "start_time": "19:30",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-wasilla-alaska-gws-6-1000",
-          "locale_id": "loc-wasilla-alaska-gws",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "10:00",
-          "language": "English",
-          "is_cws": false
-        }
-      ],
-      "phone": "907-317-5047",
-      "email": "rickey49warrz@gmail.com"
-    },
-    {
       "id": "loc-west-anchorage-alaska",
       "district_id": "dist-alaska",
       "district_name": "Alaska",
@@ -6903,23 +6863,6 @@
       ],
       "phone": "+507 6363 3882",
       "email": "somera.mcartney12380@gmail.com"
-    },
-    {
-      "id": "loc-villanueva-honduras-gws",
-      "district_id": "dist-latin-america",
-      "district_name": "Central America",
-      "district_slug": "latin-america",
-      "name": "Villanueva, Honduras GWS",
-      "slug": "villanueva-honduras-gws",
-      "kind": "group_worship_service",
-      "address": "#10 Residential Villareal Villa Nueva, Cortez, 21000, Honduras",
-      "latitude": 15.342637962367382,
-      "longitude": -87.98255416145528,
-      "languages": [],
-      "source_updated_at": "2026-12-28T13:42:23.365Z",
-      "schedule": [],
-      "phone": "504-3389-9084",
-      "email": null
     },
     {
       "id": "loc-bakersfield-california",
@@ -562888,17 +562831,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-28T13:42:23.433Z",
+  "last_updated": "2026-12-29T22:32:37.393Z",
   "last_sync": {
-    "finished_at": "2026-12-28T13:42:23.433Z",
+    "finished_at": "2026-12-29T22:32:37.393Z",
     "trigger": "cli",
-    "status": "success",
-    "message": "Checked 8,806 locales: 13 changed.",
-    "locales_total": 8806,
-    "updated": 13,
+    "status": "partial",
+    "message": "Checked 8,804 locales: 2 changed; 2 pages kept their previous data.",
+    "locales_total": 8804,
+    "updated": 0,
     "added": 0,
-    "removed": 0,
-    "fetch_failures": 0,
-    "duration_ms": 3309928
+    "removed": 2,
+    "fetch_failures": 2,
+    "duration_ms": 1962928
   }
 }
