@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-29T22:32:37.886Z",
+ "updated_at": "2026-12-30T22:22:33.337Z",
  "entries": [
+  {
+   "id": "chg-1798669353207-bucharest-romania",
+   "at": "2026-12-30T22:22:33.207Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-bucharest-romania",
+   "slug": "bucharest-romania",
+   "name": "Bucharest, Romania",
+   "kind": "local_congregation",
+   "district_id": "dist-northern-europe",
+   "district_name": "Northern Europe",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Sat 8:00 PM · English; Sun 11:30 AM · English",
+     "new": "Sat 6:00 AM · Tagalog; Sat 8:00 PM · English; Sun 11:30 AM · English",
+     "removed": [],
+     "added": [
+      "Sat 6:00 AM · Tagalog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chg-1798669353207-ellerslie-alberta",
+   "at": "2026-12-30T22:22:33.207Z",
+   "source": "cli",
+   "action": "updated",
+   "locale_id": "loc-ellerslie-alberta",
+   "slug": "ellerslie-alberta",
+   "name": "Ellerslie",
+   "kind": "local_congregation",
+   "district_id": "dist-canada-vi",
+   "district_name": "Edmonton",
+   "changes": [
+    {
+     "field": "schedule",
+     "old": "Tue 8:00 PM · English; Wed 8:00 PM · English; Sat 7:00 AM · English; Sat 11:00 AM · English; Sat 1:00 PM · English · CWS",
+     "new": "Tue 8:00 PM · English; Sat 11:00 AM · English; Sat 1:00 PM · English · CWS",
+     "removed": [
+      "Wed 8:00 PM · English",
+      "Sat 7:00 AM · English"
+     ],
+     "added": []
+    }
+   ]
+  },
   {
    "id": "chg-1798583557393-villanueva-honduras-gws",
    "at": "2026-12-29T22:32:37.393Z",

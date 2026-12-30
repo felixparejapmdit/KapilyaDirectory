@@ -8349,7 +8349,7 @@
       "languages": [
         "English"
       ],
-      "source_updated_at": "2026-12-28T13:42:23.365Z",
+      "source_updated_at": "2026-12-30T22:22:33.129Z",
       "schedule": [
         {
           "id": "sch-ellerslie-alberta-2-2000",
@@ -8358,26 +8358,6 @@
           "day_of_week": 2,
           "day_name": "Tuesday",
           "start_time": "20:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-ellerslie-alberta-3-2000",
-          "locale_id": "loc-ellerslie-alberta",
-          "service_type": "Worship",
-          "day_of_week": 3,
-          "day_name": "Wednesday",
-          "start_time": "20:00",
-          "language": "English",
-          "is_cws": false
-        },
-        {
-          "id": "sch-ellerslie-alberta-6-0700",
-          "locale_id": "loc-ellerslie-alberta",
-          "service_type": "Worship",
-          "day_of_week": 6,
-          "day_name": "Saturday",
-          "start_time": "07:00",
           "language": "English",
           "is_cws": false
         },
@@ -55591,10 +55571,21 @@
       "latitude": 44.48411211663879,
       "longitude": 26.035071268045474,
       "languages": [
+        "Tagalog",
         "English"
       ],
-      "source_updated_at": "2026-09-24T21:23:56.976Z",
+      "source_updated_at": "2026-12-30T22:22:33.129Z",
       "schedule": [
+        {
+          "id": "sch-bucharest-romania-6-0600",
+          "locale_id": "loc-bucharest-romania",
+          "service_type": "Worship",
+          "day_of_week": 6,
+          "day_name": "Saturday",
+          "start_time": "06:00",
+          "language": "Tagalog",
+          "is_cws": false
+        },
         {
           "id": "sch-bucharest-romania-6-2000",
           "locale_id": "loc-bucharest-romania",
@@ -562831,17 +562822,17 @@
       "description": "Complete worldwide directory catalog with all 8,779 congregations, extensions, and GWS."
     }
   ],
-  "last_updated": "2026-12-29T22:32:37.393Z",
+  "last_updated": "2026-12-30T22:22:33.207Z",
   "last_sync": {
-    "finished_at": "2026-12-29T22:32:37.393Z",
+    "finished_at": "2026-12-30T22:22:33.207Z",
     "trigger": "cli",
-    "status": "partial",
-    "message": "Checked 8,804 locales: 2 changed; 2 pages kept their previous data.",
+    "status": "success",
+    "message": "Checked 8,804 locales: 2 changed.",
     "locales_total": 8804,
-    "updated": 0,
+    "updated": 2,
     "added": 0,
-    "removed": 2,
-    "fetch_failures": 2,
-    "duration_ms": 1962928
+    "removed": 0,
+    "fetch_failures": 0,
+    "duration_ms": 2132866
   }
 }
